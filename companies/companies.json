@@ -1,2807 +1,3322 @@
 [
-	{
-		"name": "ABANA Technology Pvt Ltd",
-		"website": "https://www.abanatechnology.com/",
-		"headquarters": {
-			"city": "Kozhikode",
-			"state": "Kerala",
-			"country": "India"
-		},
-		"locations": [
-			{
-				"city": "Kozhikode",
-				"district": "Kozhikode",
-				"state": "Kerala",
-				"country": "India",
-				"type": "headquarters",
-				"tech_park": "Cyberpark Kozhikode",
-				"source": "https://www.abanatechnology.com/contact.html"
-			}
-		],
-		"category": ["IT Services"],
-		"careers": "https://www.abanatechnology.com/career.html",
-		"socials": {
-			"linkedin": "https://www.linkedin.com/company/abanatech/",
-			"instagram": "https://www.instagram.com/abana_technology_family"
-		}
-	},
-	{
-		"name": "Acadeno Technologies Private Limited",
-		"website": "https://www.acadeno.com/",
-		"headquarters": {
-			"city": "Kozhikode",
-			"state": "Kerala",
-			"country": "India"
-		},
-		"locations": [
-			{
-				"city": "Kozhikode",
-				"district": "Kozhikode",
-				"state": "Kerala",
-				"country": "India",
-				"type": "headquarters",
-				"tech_park": "Cyberpark Kozhikode",
-				"source": "https://www.acadeno.com/#contact"
-			}
-		],
-		"category": ["IT Services"],
-		"socials": {
-			"linkedin": "https://www.linkedin.com/company/acadeno/"
-		}
-	},
-	{
-		"name": "Acodez IT Solutions",
-		"website": "https://acodez.in/",
-		"headquarters": {
-			"city": "Kozhikode",
-			"state": "Kerala",
-			"country": "India"
-		},
-		"locations": [
-			{
-				"city": "Kozhikode",
-				"district": "Kozhikode",
-				"state": "Kerala",
-				"country": "India",
-				"type": "headquarters",
-				"tech_park": "UL CyberPark",
-				"source": "https://www.linkedin.com/company/acodez-it-solutions/about/"
-			},
-			{
-				"city": "WestHill",
-				"district": "Kozhikode",
-				"state": "Kerala",
-				"country": "India",
-				"type": "office",
-				"source": "https://acodez.in/"
-			},
-			{
-				"city": "Kochi",
-				"district": "Ernakulam",
-				"state": "Kerala",
-				"country": "India",
-				"type": "office",
-				"source": "https://acodez.in/"
-			}
-		],
-		"category": ["IT Services"],
-		"careers": "https://acodez.in/careers/",
-		"socials": {
-			"linkedin": "https://www.linkedin.com/company/acodez-it-solutions/",
-			"x": "https://x.com/acodez",
-			"dribbble": "https://dribbble.com/acodez",
-			"behance": "https://www.behance.net/acodez",
-			"instagram": "https://www.instagram.com/acodezsolutions/",
-			"facebook": "https://www.facebook.com/Acodez"
-		}
-	},
-	{
-		"name": "Actionfi Technologies",
-		"website": "https://actionfi.com/",
-		"locations": [
-			{
-				"city": "Kozhikode",
-				"district": "Kozhikode",
-				"state": "Kerala",
-				"country": "India",
-				"type": "office",
-				"tech_park": "UL CyberPark",
-				"source": "https://actionfi.com/"
-			},
-			{
-				"city": "Kochi",
-				"district": "Ernakulam",
-				"state": "Kerala",
-				"country": "India",
-				"type": "office",
-				"source": "https://actionfi.com/"
-			}
-		],
-		"category": ["IT Services"],
-		"careers": "https://actionfi.com/career/",
-		"socials": {
-			"linkedin": "https://www.linkedin.com/company/actionfi",
-			"x": "https://x.com/actionfi_",
-			"facebook": "https://www.facebook.com/actionfi2015",
-			"youtube": "https://www.youtube.com/@actionfi"
-		}
-	},
-	{
-		"name": "Adam Finastra",
-		"website": "https://adamfinastra.tech/",
-		"headquarters": {
-			"city": "Kozhikode",
-			"state": "Kerala",
-			"country": "India"
-		},
-		"locations": [
-			{
-				"city": "Kozhikode",
-				"district": "Kozhikode",
-				"state": "Kerala",
-				"country": "India",
-				"type": "headquarters",
-				"tech_park": "Cyberpark Kozhikode",
-				"source": "https://adamfinastra.tech/contact"
-			}
-		],
-		"category": ["IT Services"],
-		"socials": {
-			"linkedin": "https://www.linkedin.com/company/adam-finastra/",
-			"instagram": "https://www.instagram.com/adamfinastra/"
-		}
-	},
-	{
-		"name": "Aerovative Technologies",
-		"website": "https://www.aerovative.com/",
-		"headquarters": {
-			"city": "Kozhikode",
-			"state": "Kerala",
-			"country": "India"
-		},
-		"locations": [
-			{
-				"city": "Kozhikode",
-				"district": "Kozhikode",
-				"state": "Kerala",
-				"country": "India",
-				"type": "headquarters",
-				"tech_park": "UL CyberPark",
-				"source": "https://www.aerovative.com/contact/"
-			}
-		],
-		"category": ["IT Services", "Aviation"],
-		"careers": "https://www.aerovative.com/careers/",
-		"socials": {
-			"linkedin": "https://www.linkedin.com/company/aerovative",
-			"instagram": "https://www.instagram.com/aerovative_technologies",
-			"facebook": "https://www.facebook.com/aerovative"
-		}
-	},
-	{
-		"name": "Analystor Technologies",
-		"website": "https://www.analystortech.com/",
-		"headquarters": {
-			"city": "Kozhikode",
-			"state": "Kerala",
-			"country": "India"
-		},
-		"locations": [
-			{
-				"city": "Kozhikode",
-				"district": "Kozhikode",
-				"state": "Kerala",
-				"country": "India",
-				"type": "office",
-				"tech_park": "Cyberpark Kozhikode",
-				"source": "https://www.analystortech.com/contactus.html"
-			},
-			{
-				"city": "Trivandrum",
-				"district": "Thiruvananthapuram",
-				"state": "Kerala",
-				"country": "India",
-				"type": "office",
-				"tech_park": "Technopark Phase I",
-				"source": "https://www.analystortech.com/contactus.html"
-			}
-		],
-		"category": ["IT Services"],
-		"careers": "https://www.analystortech.com/careers.html",
-		"socials": {
-			"linkedin": "https://www.linkedin.com/company/analystor-technologies/",
-			"instagram": "https://www.instagram.com/analystortechnologies/"
-		}
-	},
-	{
-		"name": "AppSure Software Solutions Pvt Ltd",
-		"website": "https://www.appsure.in/",
-		"headquarters": {
-			"city": "Kozhikode",
-			"state": "Kerala",
-			"country": "India"
-		},
-		"locations": [
-			{
-				"city": "Kozhikode",
-				"district": "Kozhikode",
-				"state": "Kerala",
-				"country": "India",
-				"type": "headquarters",
-				"tech_park": "UL CyberPark",
-				"source": "https://www.linkedin.com/company/appsure-software-solutions/about/"
-			}
-		],
-		"category": ["IT Services"],
-		"careers": "https://www.appsure.in/Home/Career",
-		"socials": {
-			"linkedin": "https://www.linkedin.com/company/appsure-software-solutions/"
-		}
-	},
-	{
-		"name": "Artifitia Solutions LLP",
-		"website": "https://www.artifitia.com/",
-		"headquarters": {
-			"city": "Kozhikode",
-			"state": "Kerala",
-			"country": "India"
-		},
-		"locations": [
-			{
-				"city": "Kozhikode",
-				"district": "Kozhikode",
-				"state": "Kerala",
-				"country": "India",
-				"type": "headquarters",
-				"tech_park": "Cyberpark Kozhikode",
-				"source": "https://www.artifitia.com/"
-			}
-		],
-		"category": ["IT Services"],
-		"socials": {
-			"linkedin": "https://www.linkedin.com/company/artifitia-solutions"
-		}
-	},
-	{
-		"name": "Asterbyte Software Systems Pvt Ltd",
-		"website": "https://asterbyte.com/",
-		"headquarters": {
-			"city": "Noida",
-			"state": "Uttar Pradesh",
-			"country": "India"
-		},
-		"locations": [
-			{
-				"city": "Thalassery",
-				"district": "Kannur",
-				"state": "Kerala",
-				"country": "India",
-				"type": "office",
-				"source": "https://asterbyte.com/contact/"
-			},
-			{
-				"city": "Kochi",
-				"district": "Ernakulam",
-				"state": "Kerala",
-				"country": "India",
-				"type": "office",
-				"source": "https://asterbyte.com/contact/"
-			}
-		],
-		"category": ["IT Services"],
-		"careers": "https://asterbyte.com/careers/",
-		"socials": {
-			"linkedin": "https://www.linkedin.com/company/asterbyte-software-systems-private-limited/",
-			"x": "https://x.com/AsterbyteS",
-			"instagram": "https://www.instagram.com/asterbytesoftwaresystems/",
-			"facebook": "https://www.facebook.com/asterbytesoftwaresystems",
-			"youtube": "https://www.youtube.com/@asterbyte"
-		}
-	},
-	{
-		"name": "Aufait Technologies Pvt Ltd",
-		"website": "https://aufaittechnologies.com/",
-		"headquarters": {
-			"city": "Bengaluru",
-			"state": "Karnataka",
-			"country": "India"
-		},
-		"locations": [
-			{
-				"city": "Kozhikode",
-				"district": "Kozhikode",
-				"state": "Kerala",
-				"country": "India",
-				"type": "office",
-				"tech_park": "Cyberpark Kozhikode",
-				"source": "https://aufaittechnologies.com/get-touch/"
-			}
-		],
-		"category": ["IT Services"],
-		"careers": "https://aufaittechnologies.com/careers/",
-		"socials": {
-			"linkedin": "https://www.linkedin.com/company/aufait-technologies-pvt--ltd-/",
-			"x": "https://x.com/AufaitTech",
-			"instagram": "https://www.instagram.com/aufaittech/",
-			"facebook": "https://www.facebook.com/aufaittech"
-		}
-	},
-	{
-		"name": "Axel Technologies Pvt Ltd",
-		"website": "https://axeltechnologies.com/",
-		"headquarters": {
-			"city": "Kozhikode",
-			"state": "Kerala",
-			"country": "India"
-		},
-		"locations": [
-			{
-				"city": "Kozhikode",
-				"district": "Kozhikode",
-				"state": "Kerala",
-				"country": "India",
-				"type": "headquarters",
-				"tech_park": "Cyberpark Kozhikode",
-				"source": "https://www.linkedin.com/company/axeltechnologies/about/"
-			}
-		],
-		"category": ["IT Services"],
-		"careers": "https://axeltechnologies.com/careers",
-		"socials": {
-			"linkedin": "https://www.linkedin.com/company/axeltechnologies/",
-			"instagram": "https://www.instagram.com/axel_technologies/",
-			"facebook": "https://www.facebook.com/axeltechnologiespvtlimited/"
-		}
-	},
-	{
-		"name": "Bititude Technologies",
-		"website": "https://bititude.com/",
-		"headquarters": {
-			"city": "Kozhikode",
-			"state": "Kerala",
-			"country": "India"
-		},
-		"locations": [
-			{
-				"city": "Kozhikode",
-				"district": "Kozhikode",
-				"state": "Kerala",
-				"country": "India",
-				"type": "headquarters",
-				"tech_park": "UL CyberPark",
-				"source": "https://bititude.com/"
-			}
-		],
-		"category": ["IT Services"],
-		"careers": "https://hollow-astrodon-9b4.notion.site/Careers-at-Bititude-4ee44cd34a444703bd5a62df7ef8cecb",
-		"socials": {
-			"linkedin": "https://www.linkedin.com/company/bititude-technologies/",
-			"github": "https://github.com/bititude",
-			"x": "https://x.com/bititudetech",
-			"instagram": "https://www.instagram.com/bititude",
-			"facebook": "https://www.facebook.com/bititude"
-		}
-	},
-	{
-		"name": "Blackhawk Network",
-		"website": "https://www.bhnrewards.com/",
-		"locations": [
-			{
-				"city": "Kozhikode",
-				"district": "Kozhikode",
-				"state": "Kerala",
-				"country": "India",
-				"type": "office",
-				"tech_park": "UL CyberPark",
-				"source": "https://www.linkedin.com/company/blackhawk-network/"
-			}
-		],
-		"category": ["FinTech"],
-		"socials": {
-			"linkedin": "https://www.linkedin.com/company/blackhawk-network/",
-			"x": "https://x.com/BHNrewards"
-		}
-	},
-	{
-		"name": "BMS Estimating  Private Limited",
-		"website": "https://bmsestimating.com/",
-		"locations": [
-			{
-				"city": "Kozhikode",
-				"district": "Kozhikode",
-				"state": "Kerala",
-				"country": "India",
-				"type": "office",
-				"tech_park": "UL CyberPark",
-				"source": "https://www.linkedin.com/company/bms-estimating-private-limited/"
-			}
-		],
-		"category": ["Building and Construction"],
-		"socials": {
-			"linkedin": "https://www.linkedin.com/company/bms-estimating-private-limited/"
-		}
-	},
-	{
-		"name": "Bpract Software Solutions LLP",
-		"website": "https://bpract.com/",
-		"headquarters": {
-			"city": "Kozhikode",
-			"state": "Kerala",
-			"country": "India"
-		},
-		"locations": [
-			{
-				"city": "Kozhikode",
-				"district": "Kozhikode",
-				"state": "Kerala",
-				"country": "India",
-				"type": "headquarters",
-				"tech_park": "Cyberpark Kozhikode",
-				"source": "https://bpract.com/contact/"
-			}
-		],
-		"category": ["IT Services"],
-		"careers": "https://bpract.com/careers/",
-		"socials": {
-			"linkedin": "https://www.linkedin.com/company/bpract-software-solutions-llp",
-			"x": "https://x.com/bpract",
-			"instagram": "https://www.instagram.com/bpract/",
-			"facebook": "https://www.facebook.com/Bpract/"
-		}
-	},
-	{
-		"name": "Buchprufer Consultants LLP",
-		"website": "https://buchprufer.com/",
-		"headquarters": {
-			"city": "Kozhikode",
-			"state": "Kerala",
-			"country": "India"
-		},
-		"locations": [
-			{
-				"city": "Kochi",
-				"district": "Ernakulam",
-				"state": "Kerala",
-				"country": "India",
-				"type": "office",
-				"source": "https://buchprufer.com/contact-us/"
-			},
-			{
-				"city": "Kozhikode",
-				"district": "Kozhikode",
-				"state": "Kerala",
-				"country": "India",
-				"type": "headquarters",
-				"tech_park": "UL CyberPark",
-				"source": "https://buchprufer.com/contact-us/"
-			}
-		],
-		"category": ["Financial Services"],
-		"careers": "https://careers.buchprufer.com/job-openings/",
-		"socials": {
-			"linkedin": "https://www.linkedin.com/company/buchprufer-consultants-llp/",
-			"instagram": "https://www.instagram.com/buchprufer_consultants/",
-			"facebook": "https://www.facebook.com/buchprufer/",
-			"youtube": "https://www.youtube.com/channel/UC6zWPJEn8mDIFhIImDGz6Zw"
-		}
-	},
-	{
-		"name": "CADMUS Steel Detailing Services",
-		"website": "https://www.cadmussteel.com/",
-		"headquarters": {
-			"city": "Kozhikode",
-			"state": "Kerala",
-			"country": "India"
-		},
-		"locations": [
-			{
-				"city": "Kozhikode",
-				"district": "Kozhikode",
-				"state": "Kerala",
-				"country": "India",
-				"type": "headquarters",
-				"tech_park": "Cyberpark Kozhikode",
-				"source": "https://www.cadmussteel.com"
-			}
-		],
-		"category": ["Engineering Services"],
-		"careers": "https://www.cadmussteel.com/career",
-		"socials": {
-			"linkedin": "https://www.linkedin.com/company/cadmussteel/",
-			"instagram": "https://www.instagram.com/cadmussteel",
-			"facebook": "https://www.facebook.com/cadmussteel"
-		}
-	},
-	{
-		"name": "Coddle Technologies Pvt Ltd",
-		"website": "https://www.coddletech.com/",
-		"headquarters": {
-			"city": "Bengaluru",
-			"state": "Karnataka",
-			"country": "India"
-		},
-		"locations": [
-			{
-				"city": "Kozhikode",
-				"district": "Kozhikode",
-				"state": "Kerala",
-				"country": "India",
-				"type": "office",
-				"tech_park": "Cyberpark Kozhikode",
-				"source": "https://www.coddletech.com/contact-us"
-			}
-		],
-		"category": ["IT Services"],
-		"careers": "https://www.coddletech.com/careers",
-		"socials": {
-			"linkedin": "https://www.linkedin.com/company/coddletech",
-			"x": "https://x.com/coddletech",
-			"instagram": "https://www.instagram.com/coddletech",
-			"facebook": "https://www.facebook.com/coddletech/",
-			"youtube": "https://www.youtube.com/@coddletech"
-		}
-	},
-	{
-		"name": "CodeAce IT Solutions LLP",
-		"website": "https://codeace.com/",
-		"headquarters": {
-			"city": "Kozhikode",
-			"state": "Kerala",
-			"country": "India"
-		},
-		"locations": [
-			{
-				"city": "Kozhikode",
-				"district": "Kozhikode",
-				"state": "Kerala",
-				"country": "India",
-				"type": "headquarters",
-				"tech_park": "Cyberpark Kozhikode",
-				"source": "https://codeace.com/careers/"
-			}
-		],
-		"category": ["IT Services"],
-		"careers": "https://codeace.com/careers/",
-		"socials": {
-			"linkedin": "https://www.linkedin.com/company/codeace",
-			"instagram": "https://www.instagram.com/codeaceit/",
-			"facebook": "https://www.facebook.com/CodeAceIT",
-			"youtube": "https://www.youtube.com/channel/UCKLOzxG0-saHdMlBPUTjJag"
-		}
-	},
-	{
-		"name": "Codesap Technologies LLP",
-		"website": "https://www.codesap.com/",
-		"headquarters": {
-			"city": "Kozhikode",
-			"state": "Kerala",
-			"country": "India"
-		},
-		"locations": [
-			{
-				"city": "Kozhikode",
-				"district": "Kozhikode",
-				"state": "Kerala",
-				"country": "India",
-				"type": "headquarters",
-				"tech_park": "UL CyberPark",
-				"source": "https://www.codesap.com/"
-			}
-		],
-		"category": ["IT Services"],
-		"careers": "https://www.codesap.com/pg/career/",
-		"socials": {
-			"linkedin": "https://www.linkedin.com/company/codesap/",
-			"x": "https://x.com/codesap",
-			"instagram": "https://www.instagram.com/codesap/",
-			"facebook": "https://www.facebook.com/codesap/",
-			"youtube": "https://www.youtube.com/@codesaptechnologies"
-		}
-	},
-	{
-		"name": "Codilar Technologies",
-		"website": "https://www.codilar.com/",
-		"headquarters": {
-			"city": "Bengaluru",
-			"state": "Karnataka",
-			"country": "India"
-		},
-		"locations": [
-			{
-				"city": "Kozhikode",
-				"district": "Kozhikode",
-				"state": "Kerala",
-				"country": "India",
-				"type": "office",
-				"tech_park": "Cyberpark Kozhikode",
-				"source": "https://www.linkedin.com/company/codilar/about/"
-			}
-		],
-		"category": ["IT Services"],
-		"careers": "https://resource.codilar.com/jobs",
-		"socials": {
-			"linkedin": "https://www.linkedin.com/company/codilar/",
-			"x": "https://x.com/codilar",
-			"instagram": "https://www.instagram.com/hello_codilar/",
-			"facebook": "https://www.facebook.com/HelloCodilar/",
-			"youtube": "https://www.youtube.com/@CodilarTechnologiesPvtLtd"
-		}
-	},
-	{
-		"name": "Cronus Steel Detailing Pvt Ltd",
-		"website": "https://www.cronussteel.com/",
-		"headquarters": {
-			"city": "Austin",
-			"state": "Texas",
-			"country": "USA"
-		},
-		"locations": [
-			{
-				"city": "Kozhikode",
-				"district": "Kozhikode",
-				"state": "Kerala",
-				"country": "India",
-				"type": "office",
-				"tech_park": "Cyberpark Kozhikode",
-				"source": "https://www.cronussteel.com/contact"
-			}
-		],
-		"category": ["Construction", "Engineering"],
-		"careers": "https://www.cronussteel.com/career",
-		"socials": {
-			"linkedin": "https://www.linkedin.com/company/cronus-steel-detailing/",
-			"x": "https://x.com/CronusSteel",
-			"facebook": "https://www.facebook.com/cronussteel",
-			"youtube": "https://www.youtube.com/channel/UCU-gL-7w2Iom_2vPBI3Df3A"
-		}
-	},
-	{
-		"name": "D4 Integrated Security Solution LLP",
-		"website": "https://www.dfoursec.com/",
-		"headquarters": {
-			"city": "Kozhikode",
-			"state": "Kerala",
-			"country": "India"
-		},
-		"locations": [
-			{
-				"city": "Kozhikode",
-				"district": "Kozhikode",
-				"state": "Kerala",
-				"country": "India",
-				"type": "headquarters",
-				"tech_park": "Cyberpark Kozhikode",
-				"source": "https://www.dfoursec.com/"
-			}
-		],
-		"category": ["IT Services"],
-		"careers": "https://www.dfoursec.com/career.php",
-		"socials": {
-			"linkedin": "https://www.linkedin.com/company/d4-integrated-security-solutions-llp/",
-			"instagram": "https://www.instagram.com/d4securitysolutions",
-			"youtube": "https://www.youtube.com/channel/UCaFgssXN1cENTtIY1FITxIA"
-		}
-	},
-	{
-		"name": "Dezen Consultants International Pvt Ltd",
-		"website": "http://www.dezen.in/",
-		"headquarters": {
-			"city": "Kozhikode",
-			"state": "Kerala",
-			"country": "India"
-		},
-		"locations": [
-			{
-				"city": "Kozhikode",
-				"district": "Kozhikode",
-				"state": "Kerala",
-				"country": "India",
-				"type": "headquarters",
-				"tech_park": "HILITE Business Park",
-				"source": "https://dezen.in/about-us/"
-			}
-		],
-		"category": ["Construction"],
-		"careers": "https://dezen.in/careers/",
-		"socials": {
-			"linkedin": "https://www.linkedin.com/company/dezen-consultants-international/"
-		}
-	},
-	{
-		"name": "Direct Axis Technology LLC",
-		"website": "https://directaxistech.com/",
-		"headquarters": {
-			"city": "Dubai",
-			"state": "Dubai",
-			"country": "UAE"
-		},
-		"locations": [
-			{
-				"city": "Kozhikode",
-				"district": "Kozhikode",
-				"state": "Kerala",
-				"country": "India",
-				"type": "office",
-				"tech_park": "UL CyberPark",
-				"source": "https://www.linkedin.com/company/direct-axis-technology/about"
-			}
-		],
-		"category": ["IT Services"],
-		"careers": "https://directaxistech.com/career/",
-		"socials": {
-			"linkedin": "https://www.linkedin.com/company/direct-axis-technology/",
-			"instagram": "https://www.instagram.com/directaxistech/",
-			"facebook": "https://www.facebook.com/DirectAxistech/",
-			"youtube": "https://www.youtube.com/@DirectAxisTechnology"
-		}
-	},
-	{
-		"name": "Doctosmart",
-		"website": "http://www.doctosmart.com/",
-		"headquarters": {
-			"city": "Kozhikode",
-			"state": "Kerala",
-			"country": "India"
-		},
-		"locations": [
-			{
-				"city": "Kozhikode",
-				"district": "Kozhikode",
-				"state": "Kerala",
-				"country": "India",
-				"type": "headquarters",
-				"tech_park": "Cyberpark Kozhikode",
-				"source": "http://www.doctosmart.com/contact-us.html"
-			},
-			{
-				"city": "Kochi",
-				"district": "Ernakulam",
-				"state": "Kerala",
-				"country": "India",
-				"type": "office",
-				"source": "http://www.doctosmart.com/contact-us.html"
-			}
-		],
-		"category": ["Healthcare", "IT Services"],
-		"careers": "http://www.doctosmart.com/jobs.html",
-		"socials": {
-			"linkedin": "https://www.linkedin.com/company/doctosmart-enterprises-private-limited/",
-			"instagram": "https://www.instagram.com/doctosmart"
-		}
-	},
-	{
-		"name": "EQUAL ERP PRIVATE LIMITED",
-		"website": "https://www.equal.ae/",
-		"headquarters": {
-			"city": "Abu Dhabi",
-			"state": "Abu Dhabi",
-			"country": "UAE"
-		},
-		"locations": [
-			{
-				"city": "Kozhikode",
-				"district": "Kozhikode",
-				"state": "Kerala",
-				"country": "India",
-				"type": "office",
-				"tech_park": "UL Cyberpark",
-				"source": "https://www.equal.ae/contact-us"
-			}
-		],
-		"category": ["IT Services"],
-		"socials": {
-			"linkedin": "https://www.linkedin.com/company/equal-erp/",
-			"x": "https://x.com/EqualErp",
-			"instagram": "https://www.instagram.com/equal_erp/",
-			"facebook": "https://www.facebook.com/EQUAL.ERP/"
-		}
-	},
-	{
-		"name": "eSynergy Software Technologies Pvt Ltd",
-		"website": "https://www.esynergysoft.com/",
-		"headquarters": {
-			"city": "Kozhikode",
-			"state": "Kerala",
-			"country": "India"
-		},
-		"locations": [
-			{
-				"city": "Kozhikode",
-				"district": "Kozhikode",
-				"state": "Kerala",
-				"country": "India",
-				"type": "office",
-				"tech_park": "Cyberpark Kozhikode",
-				"source": "https://www.esynergysoft.com/contact.html"
-			},
-			{
-				"city": "Kozhikode",
-				"district": "Kozhikode",
-				"state": "Kerala",
-				"country": "India",
-				"type": "headquarters",
-				"source": "https://www.linkedin.com/company/esynergysoftwares/about/"
-			}
-		],
-		"category": ["IT Services"],
-		"careers": "https://www.esynergysoft.com/careers.html",
-		"socials": {
-			"linkedin": "https://www.linkedin.com/company/esynergysoftwares/",
-			"facebook": "https://www.facebook.com/esynergysoftwares/"
-		}
-	},
-	{
-		"name": "FantaCode Private Limited",
-		"website": "https://www.fantacode.com/",
-		"headquarters": {
-			"city": "Kozhikode",
-			"state": "Kerala",
-			"country": "India"
-		},
-		"locations": [
-			{
-				"city": "Kozhikode",
-				"district": "Kozhikode",
-				"state": "Kerala",
-				"country": "India",
-				"type": "headquarters",
-				"tech_park": "Cyberpark Kozhikode",
-				"source": "https://www.fantacode.com/contact-us"
-			}
-		],
-		"category": ["IT Services", "Software Development"],
-		"careers": "https://www.fantacode.com/career#job-openings",
-		"socials": {
-			"linkedin": "https://www.linkedin.com/company/fantacode",
-			"x": "https://x.com/fantacode",
-			"instagram": "https://www.instagram.com/fantacode/",
-			"facebook": "https://www.facebook.com/fantacode/?_rdr"
-		}
-	},
-	{
-		"name": "Freston Analytics",
-		"website": "http://www.frestonanalytics.com/",
-		"headquarters": {
-			"city": "IPSWICH",
-			"state": "London",
-			"country": "UK"
-		},
-		"locations": [
-			{
-				"city": "Kozhikode",
-				"district": "Kozhikode",
-				"state": "Kerala",
-				"country": "India",
-				"type": "office",
-				"tech_park": "Cyberpark Kozhikode",
-				"source": "https://www.linkedin.com/company/frestonanalytics/about/"
-			}
-		],
-		"category": ["IT Services"],
-		"socials": {
-			"linkedin": "https://www.linkedin.com/company/frestonanalytics"
-		}
-	},
-	{
-		"name": "Getlead Analytics Pvt Ltd",
-		"website": "https://getleadcrm.com/",
-		"headquarters": {
-			"city": "Kozhikode",
-			"state": "Kerala",
-			"country": "India"
-		},
-		"locations": [
-			{
-				"city": "Kozhikode",
-				"district": "Kozhikode",
-				"state": "Kerala",
-				"country": "India",
-				"type": "headquarters",
-				"tech_park": "Cyberpark Kozhikode",
-				"source": "https://getleadcrm.com/contact-us"
-			}
-		],
-		"category": ["IT Services"],
-		"careers": "https://getleadcrm.com/careers",
-		"socials": {
-			"linkedin": "https://www.linkedin.com/company/getleadconnect/",
-			"facebook": "https://www.facebook.com/getleadconnect",
-			"youtube": "https://www.youtube.com/channel/UCY7DNqAFvIKvvDn0agBFDGQ"
-		}
-	},
-	{
-		"name": "GJ Global IT Ventures Pvt Ltd",
-		"website": "https://www.gjglobalsoft.com/",
-		"headquarters": {
-			"city": "Kozhikode",
-			"state": "Kerala",
-			"country": "India"
-		},
-		"locations": [
-			{
-				"city": "Kozhikode",
-				"district": "Kozhikode",
-				"state": "Kerala",
-				"country": "India",
-				"type": "headquarters",
-				"tech_park": "Cyberpark Kozhikode",
-				"source": "https://www.gjglobalsoft.com/contact-us"
-			}
-		],
-		"category": ["IT Services"],
-		"careers": "https://www.gjglobalsoft.com/career",
-		"socials": {
-			"linkedin": "https://www.linkedin.com/company/gj-global/",
-			"instagram": "https://www.instagram.com/gjglobalsoft",
-			"youtube": "https://www.youtube.com/@GJGlobal-g26"
-		}
-	},
-	{
-		"name": "Gritstone Technologies",
-		"website": "https://gritstonetech.com/",
-		"headquarters": {
-			"city": "Exton",
-			"state": "Pennsylvania",
-			"country": "USA"
-		},
-		"locations": [
-			{
-				"city": "Kozhikode",
-				"district": "Kozhikode",
-				"state": "Kerala",
-				"country": "India",
-				"type": "office",
-				"tech_park": "UL CyberPark",
-				"source": "https://www.gritstonetech.com/location.html"
-			},
-			{
-				"city": "Kozhikode",
-				"district": "Kozhikode",
-				"state": "Kerala",
-				"country": "India",
-				"type": "office",
-				"tech_park": "CyberPark Kozhikode",
-				"source": "https://www.gritstonetech.com/location.html"
-			},
-			{
-				"city": "Trivandrum",
-				"district": "Thiruvananthapuram",
-				"state": "Kerala",
-				"country": "India",
-				"type": "office",
-				"tech_park": "Technopark Phase IV",
-				"source": "https://www.gritstonetech.com/location.html"
-			},
-			{
-				"city": "Kochi",
-				"district": "Ernakulam",
-				"state": "Kerala",
-				"country": "India",
-				"type": "office",
-				"tech_park": "Infopark Phase II",
-				"source": "https://www.gritstonetech.com/location.html"
-			}
-		],
-		"category": ["IT Services"],
-		"careers": "https://gritstonetech.repetor.com/career",
-		"socials": {
-			"linkedin": "https://www.linkedin.com/company/gritstone-technologies/",
-			"x": "https://x.com/gritstone_tech",
-			"instagram": "http://instagram.com/gritstonetechnologies/",
-			"facebook": "https://www.facebook.com/gritstonetechnologies",
-			"youtube": "https://www.youtube.com/channel/UCi8Dyd2dyPKD3aqq70KSRww"
-		}
-	},
-	{
-		"name": "Hexeam Software Solutions",
-		"website": "https://www.hexeam.com/",
-		"headquarters": {
-			"city": "Kozhikode",
-			"state": "Kerala",
-			"country": "India"
-		},
-		"locations": [
-			{
-				"city": "Kozhikode",
-				"district": "Kozhikode",
-				"state": "Kerala",
-				"country": "India",
-				"type": "office",
-				"tech_park": "UL CyberPark",
-				"source": "https://www.linkedin.com/company/hexeam-software-solutions/about/"
-			},
-			{
-				"city": "Kozhikode",
-				"district": "Kozhikode",
-				"state": "Kerala",
-				"country": "India",
-				"type": "office",
-				"tech_park": "Cyberpark Kozhikode",
-				"source": "https://www.linkedin.com/company/hexeam-software-solutions/about/"
-			}
-		],
-		"category": ["Software Development", "IT Services"],
-		"careers": "https://www.hexeam.com/career/",
-		"socials": {
-			"linkedin": "https://www.linkedin.com/company/hexeam-software-solutions",
-			"x": "https://x.com/hexeamsolutions",
-			"instagram": "https://www.instagram.com/hexeamsolutions/",
-			"facebook": "https://www.facebook.com/hexeamsolutions"
-		}
-	},
-	{
-		"name": "HyperBlox Inc",
-		"website": "https://hyperblox.io/",
-		"headquarters": {
-			"city": "Nashua",
-			"state": "New Hampshire",
-			"country": "USA"
-		},
-		"locations": [
-			{
-				"city": "Kozhikode",
-				"district": "Kozhikode",
-				"state": "Kerala",
-				"country": "India",
-				"type": "office",
-				"tech_park": "UL CyberPark",
-				"source": "https://www.linkedin.com/company/hyperblox-inc/"
-			}
-		],
-		"category": ["IT Serviecs"],
-		"careers": "https://hyperblox.io/company/careers/",
-		"socials": {
-			"linkedin": "https://www.linkedin.com/company/hyperblox-inc/"
-		}
-	},
-	{
-		"name": "Iluzia Lab LLP",
-		"website": "https://iluzialabs.com/",
-		"headquarters": {
-			"city": "Kozhikode",
-			"state": "Kerala",
-			"country": "India"
-		},
-		"locations": [
-			{
-				"city": "Kozhikode",
-				"district": "Kozhikode",
-				"state": "Kerala",
-				"country": "India",
-				"type": "headquarters",
-				"tech_park": "Cyberpark Kozhikode",
-				"source": "https://iluzialabs.com/top-virtual-labs-in-india/"
-			}
-		],
-		"category": ["IT Services"],
-		"careers": "https://iluzialabs.com/careers/",
-		"socials": {
-			"linkedin": "https://www.linkedin.com/company/iluzialab/",
-			"instagram": "https://www.instagram.com/iluzialab/",
-			"facebook": "https://www.facebook.com/iluzialabs/",
-			"youtube": "https://www.youtube.com/channel/UCnTliDX2GaASeREzo2e3YXA"
-		}
-	},
-	{
-		"name": "Infinite Open Source Solutions LLP",
-		"website": "https://ioss.co/",
-		"headquarters": {
-			"city": "Kozhikode",
-			"state": "Kerala",
-			"country": "India"
-		},
-		"locations": [
-			{
-				"city": "Kozhikode",
-				"district": "Kozhikode",
-				"state": "Kerala",
-				"country": "India",
-				"type": "headquarters",
-				"tech_park": "Cyberpark Kozhikode",
-				"source": "https://ioss.co/contact-us"
-			}
-		],
-		"category": ["IT Services"],
-		"careers": "https://ioss.co/careers",
-		"socials": {
-			"linkedin": "https://www.linkedin.com/company/infinite-open-source-solutions/",
-			"instagram": "https://www.instagram.com/infinite_open_source_solutions/",
-			"facebook": "https://www.facebook.com/infiniteopensourcesolutions/"
-		}
-	},
-	{
-		"name": "IOCOD Infotech",
-		"website": "https://iocod.com/",
-		"headquarters": {
-			"city": "New York",
-			"state": "New York",
-			"country": "USA"
-		},
-		"locations": [
-			{
-				"city": "Kozhikode",
-				"district": "Kozhikode",
-				"state": "Kerala",
-				"country": "India",
-				"type": "office",
-				"tech_park": "Cyberpark Kozhikode",
-				"source": "https://iocod.com/"
-			}
-		],
-		"category": ["IT Services", "FinTech"],
-		"careers": "https://iocod.com/careers",
-		"socials": {
-			"linkedin": "https://www.linkedin.com/company/iocodinfotech/",
-			"x": "https://x.com/iocodinfotech",
-			"instagram": "https://www.instagram.com/iocod_infotech/",
-			"facebook": "https://www.facebook.com/iocodinfotech"
-		}
-	},
-	{
-		"name": "ioNob Innovations LLP",
-		"website": "https://ionob.com/",
-		"locations": [
-			{
-				"city": "Kozhikode",
-				"district": "Kozhikode",
-				"state": "Kerala",
-				"country": "India",
-				"type": "office",
-				"tech_park": "Cyberpark Kozhikode",
-				"source": "https://ionob.com/"
-			}
-		],
-		"category": ["IT Services"],
-		"careers": "https://ionob.com/career/",
-		"socials": {
-			"linkedin": "https://www.linkedin.com/company/ionob/",
-			"facebook": "https://www.facebook.com/ionobtechnologies"
-		}
-	},
-	{
-		"name": "IPIX Technologies",
-		"website": "https://www.ipixtechnologies.com/",
-		"headquarters": {
-			"city": "Kozhikode",
-			"state": "Kerala",
-			"country": "India"
-		},
-		"locations": [
-			{
-				"city": "Kozhikode",
-				"district": "Kozhikode",
-				"state": "Kerala",
-				"country": "India",
-				"type": "headquarters",
-				"tech_park": "Cyberpark Kozhikode",
-				"source": "https://www.ipixtechnologies.com/"
-			}
-		],
-		"category": ["IT Sevices"],
-		"careers": "https://www.ipixtechnologies.com/careers",
-		"socials": {
-			"linkedin": "https://www.linkedin.com/company/ipixtech/",
-			"x": "https://x.com/ipixtech",
-			"behance": "https://www.behance.net/ipixtechnologies",
-			"instagram": "https://www.instagram.com/ipixtech",
-			"facebook": "https://www.facebook.com/ipixtech",
-			"youtube": "https://www.youtube.com/@ipixtechnologies2164"
-		}
-	},
-	{
-		"name": "John & Smith Solutions Pvt Ltd",
-		"website": "https://johnandsmithglobal.com/",
-		"headquarters": {
-			"city": "Kozhikode",
-			"state": "Kerala",
-			"country": "India"
-		},
-		"locations": [
-			{
-				"city": "Kozhikode",
-				"district": "Kozhikode",
-				"state": "Kerala",
-				"country": "India",
-				"type": "headquarters",
-				"tech_park": "Cyberpark Kozhikode",
-				"source": "https://www.linkedin.com/company/johnandsmith/about/"
-			}
-		],
-		"category": ["IT Services"],
-		"careers": "https://johnandsmithglobal.com/careers",
-		"socials": {
-			"linkedin": "https://www.linkedin.com/company/johnandsmith/",
-			"x": "https://x.com/johnandsmithuk",
-			"instagram": "https://www.instagram.com/johnandsmithglobal/",
-			"facebook": "https://www.facebook.com/johnandsmith.co.uk"
-		}
-	},
-	{
-		"name": "Keype Technologies",
-		"website": "https://www.keype.com/",
-		"locations": [
-			{
-				"city": "Kozhikode",
-				"district": "Kozhikode",
-				"state": "Kerala",
-				"country": "India",
-				"type": "office",
-				"tech_park": "Cyberpark Kozhikode",
-				"source": "https://cyberparks.in/companies-at-park/"
-			}
-		],
-		"category": ["IT Services"],
-		"socials": {
-			"linkedin": "https://www.linkedin.com/company/keype/",
-			"x": "https://x.com/keype",
-			"facebook": "https://www.facebook.com/keype.systems"
-		}
-	},
-	{
-		"name": "LeEYET Techni Hub LLP",
-		"website": "https://leeyet.com/",
-		"headquarters": {
-			"city": "Kozhikode",
-			"state": "Kerala",
-			"country": "India"
-		},
-		"locations": [
-			{
-				"city": "Kozhikode",
-				"district": "Kozhikode",
-				"state": "Kerala",
-				"country": "India",
-				"type": "headquarters",
-				"tech_park": "Cyberpark",
-				"source": "https://leeyet.com/#contactUs"
-			}
-		],
-		"category": ["IT Services"],
-		"careers": "https://leeyet.com/careers",
-		"socials": {
-			"linkedin": "https://www.linkedin.com/company/leeye-t-techno-hub-llp/",
-			"x": "https://x.com/LEEYE_T",
-			"instagram": "https://www.instagram.com/leeyet1/",
-			"facebook": "https://www.facebook.com/LeEYETtechnohub/"
-		}
-	},
-	{
-		"name": "Lenok Solutions",
-		"website": "https://lenoksolutions.com/",
-		"headquarters": {
-			"city": "Kozhikode",
-			"state": "Kerala",
-			"country": "India"
-		},
-		"locations": [
-			{
-				"city": "Kozhikode",
-				"district": "Kozhikode",
-				"state": "Kerala",
-				"country": "India",
-				"type": "headquarters",
-				"tech_park": "UL CyberPark",
-				"source": "https://lenoksolutions.com/"
-			}
-		],
-		"category": ["IT Services", "Software Development", "Aviation"],
-		"careers": "https://lenoksolutions.com/career/",
-		"socials": {
-			"linkedin": "https://www.linkedin.com/company/lenok-solution/"
-		}
-	},
-	{
-		"name": "Lilac Infotech",
-		"website": "https://lilacinfotech.com/",
-		"headquarters": {
-			"city": "Kozhikode",
-			"state": "Kerala",
-			"country": "India"
-		},
-		"locations": [
-			{
-				"city": "Kozhikode",
-				"district": "Kozhikode",
-				"state": "Kerala",
-				"country": "India",
-				"type": "headquarters",
-				"tech_park": "Cyberpark Kozhikode",
-				"source": "https://lilacinfotech.com/contact-us"
-			}
-		],
-		"category": ["IT Services"],
-		"careers": "https://lilacinfotech.com/careers",
-		"socials": {
-			"linkedin": "https://linkedin.com/company/lilac-infotech-pvt-ltd/",
-			"x": "https://x.com/LilacInfotech",
-			"behance": "https://www.behance.net/lilac-infotech",
-			"instagram": "https://www.instagram.com/lilacinfotech/",
-			"facebook": "https://www.facebook.com/lilacinfotech/"
-		}
-	},
-	{
-		"name": "Limenzy Technologies Pvt Ltd",
-		"website": "https://limenzy.com/",
-		"headquarters": {
-			"city": "Kozhikode",
-			"state": "Kerala",
-			"country": "India"
-		},
-		"locations": [
-			{
-				"city": "Kozhikode",
-				"district": "Kozhikode",
-				"state": "Kerala",
-				"country": "India",
-				"type": "headquarters",
-				"tech_park": "Cyberpark Kozhikode",
-				"source": "https://limenzy.com/"
-			}
-		],
-		"category": ["IT Services"],
-		"careers": "https://limenzy.com/careers",
-		"socials": {
-			"linkedin": "https://www.linkedin.com/company/limenzy-technologies",
-			"x": "https://x.com/limenzy1",
-			"instagram": "https://www.instagram.com/limenzy/",
-			"facebook": "https://www.facebook.com/limenzy/"
-		}
-	},
-	{
-		"name": "Lithos Technosoft Pvt Ltd",
-		"website": "https://www.lithostechnosoft.com/",
-		"headquarters": {
-			"city": "Kozhikode",
-			"state": "Kerala",
-			"country": "India"
-		},
-		"locations": [
-			{
-				"city": "Kozhikode",
-				"district": "Kozhikode",
-				"state": "Kerala",
-				"country": "India",
-				"type": "office",
-				"tech_park": "Cyberpark Kozhikode",
-				"source": "https://www.lithostechnosoft.com/contact"
-			}
-		],
-		"category": ["IT Services"],
-		"careers": "https://www.lithostechnosoft.com/careers",
-		"socials": {
-			"instagram": "https://www.instagram.com/lithostechnosoft/",
-			"youtube": "https://www.youtube.com/@LithosPOS"
-		}
-	},
-	{
-		"name": "Logiology Solutions",
-		"website": "https://logiology.com/",
-		"headquarters": {
-			"city": "Kozhikode",
-			"state": "Kerala",
-			"country": "India"
-		},
-		"locations": [
-			{
-				"city": "Kozhikode",
-				"district": "Kozhikode",
-				"state": "Kerala",
-				"country": "India",
-				"type": "headquarters",
-				"tech_park": "Cyberpark Kozhikode",
-				"source": "https://logiology.com/"
-			},
-			{
-				"city": "Kozhikode",
-				"district": "Kozhikode",
-				"state": "Kerala",
-				"country": "India",
-				"type": "office",
-				"tech_park": "HILITE Business Park",
-				"source": "https://logiology.com/"
-			}
-		],
-		"category": ["IT Services"],
-		"careers": "https://logiology.com/career",
-		"socials": {
-			"linkedin": "https://www.linkedin.com/company/logiologysolutions/",
-			"instagram": "https://www.instagram.com/logiology",
-			"facebook": "https://www.facebook.com/logiology/",
-			"youtube": "https://www.youtube.com/channel/UC63W3BuZ-3U1YLfnjgf7lOg"
-		}
-	},
-	{
-		"name": "M2H Infotech LLP",
-		"website": "https://m2hinfotech.com/",
-		"headquarters": {
-			"city": "Kozhikode",
-			"state": "Kerala",
-			"country": "India"
-		},
-		"locations": [
-			{
-				"city": "Kozhikode",
-				"district": "Kozhikode",
-				"state": "Kerala",
-				"country": "India",
-				"type": "headquarters",
-				"tech_park": "Cyberpark Kozhikode",
-				"source": "https://m2hinfotech.com/contact"
-			}
-		],
-		"category": ["IT Services"],
-		"socials": {
-			"linkedin": "https://www.linkedin.com/company/m2hinfotechllp/",
-			"instagram": "https://www.instagram.com/m2hinfotech",
-			"facebook": "https://www.facebook.com/profile.php?id=61586500712791"
-		}
-	},
-	{
-		"name": "Mechanfo Intellect",
-		"website": "https://mechanfo.com/",
-		"headquarters": {
-			"city": "Kozhikode",
-			"state": "Kerala",
-			"country": "India"
-		},
-		"locations": [
-			{
-				"city": "Kozhikode",
-				"district": "Kozhikode",
-				"state": "Kerala",
-				"country": "India",
-				"type": "headquarters",
-				"tech_park": "Cyberpark Kozhikode",
-				"source": "https://www.linkedin.com/company/mechanfointellect/about/"
-			}
-		],
-		"category": ["IT Services"],
-		"socials": {
-			"linkedin": "https://www.linkedin.com/company/mechanfointellect/",
-			"x": "https://x.com/mechanfo",
-			"instagram": "https://www.instagram.com/mechanfo"
-		}
-	},
-	{
-		"name": "MedAura Infotech Pvt Ltd",
-		"website": "https://medaura.io/",
-		"headquarters": {
-			"city": "Kozhikode",
-			"state": "Kerala",
-			"country": "India"
-		},
-		"locations": [
-			{
-				"city": "Kozhikode",
-				"district": "Kozhikode",
-				"state": "Kerala",
-				"country": "India",
-				"type": "headquarters",
-				"tech_park": "Cyberpark Kozhikode",
-				"source": "https://medaura.io"
-			}
-		],
-		"category": ["Healthcare", "IT Services"],
-		"careers": "https://medaura.io/careers",
-		"socials": {
-			"linkedin": "https://www.linkedin.com/company/medaura-erp/",
-			"instagram": "https://www.instagram.com/medaura.erp",
-			"facebook": "https://www.facebook.com/medauraerp"
-		}
-	},
-	{
-		"name": "Mentor Performance Rating Pvt Ltd",
-		"website": "https://mentorperformance.com/",
-		"headquarters": {
-			"city": "Kozhikode",
-			"state": "Kerala",
-			"country": "India"
-		},
-		"locations": [
-			{
-				"city": "Kozhikode",
-				"district": "Kozhikode",
-				"state": "Kerala",
-				"country": "India",
-				"type": "headquarters",
-				"tech_park": "Cyberpark Kozhikode",
-				"source": "https://mentorperformance.com/contact-us/"
-			}
-		],
-		"category": ["IT Services"],
-		"socials": {
-			"linkedin": "https://www.linkedin.com/company/mentor-performance-rating-private-ltd/",
-			"instagram": "https://www.instagram.com/icresp_erp/",
-			"facebook": "https://www.facebook.com/mentorperformance"
-		}
-	},
-	{
-		"name": "Meridian Solutions Inc",
-		"website": "http://www.meridian.net.in/",
-		"locations": [
-			{
-				"city": "Kozhikode",
-				"district": "Kozhikode",
-				"state": "Kerala",
-				"country": "India",
-				"type": "office",
-				"source": "https://www.meridian.net.in/contact/"
-			},
-			{
-				"city": "Ernakulam",
-				"district": "Ernakulam",
-				"state": "Kerala",
-				"country": "India",
-				"type": "office",
-				"source": "https://www.meridian.net.in/contact/"
-			},
-			{
-				"city": "Kozhikode",
-				"district": "Kozhikode",
-				"state": "Kerala",
-				"country": "India",
-				"type": "office",
-				"tech_park": "UL CyberPark",
-				"source": "https://www.meridian.net.in/contact/"
-			},
-			{
-				"city": "Kozhikode",
-				"district": "Kozhikode",
-				"state": "Kerala",
-				"country": "India",
-				"type": "office",
-				"tech_park": "HILITE Business Park",
-				"source": "https://www.meridian.net.in/contact/"
-			}
-		],
-		"category": ["IT Services"],
-		"careers": "https://www.meridian.net.in/career/",
-		"socials": {
-			"linkedin": "https://www.linkedin.com/company/meridiansolutions/",
-			"x": "https://x.com/meridianinc",
-			"instagram": "https://www.instagram.com/meridiansolutionsinc",
-			"facebook": "https://www.facebook.com/MeridianITSolutions"
-		}
-	},
-	{
-		"name": "Midnay Tech Pvt Ltd",
-		"website": "https://midnay.com/",
-		"headquarters": {
-			"city": "Kozhikode",
-			"state": "Kerala",
-			"country": "India"
-		},
-		"locations": [
-			{
-				"city": "Kakkanchery",
-				"district": "Malappuram",
-				"state": "Kerala",
-				"country": "India",
-				"type": "office",
-				"tech_park": "Kinfra Techno Industrial Park",
-				"source": "https://midnay.com"
-			},
-			{
-				"city": "Kozhikode",
-				"district": "Kozhikode",
-				"state": "Kerala",
-				"country": "India",
-				"type": "office",
-				"tech_park": "Cyberpark Kozhikode",
-				"source": "https://www.linkedin.com/company/midnay/about/"
-			}
-		],
-		"category": ["IT Services"],
-		"careers": "https://midnay.com/hiring/",
-		"socials": {
-			"linkedin": "https://www.linkedin.com/company/midnay/",
-			"x": "https://x.com/midnay_hq",
-			"instagram": "https://www.instagram.com/midnay_hq/",
-			"facebook": "https://www.facebook.com/midnayhq"
-		}
-	},
-	{
-		"name": "Mojgenie IT Solutions Pvt Ltd",
-		"website": "https://mojgenie.com/",
-		"headquarters": {
-			"city": "Kozhikode",
-			"state": "Kerala",
-			"country": "India"
-		},
-		"locations": [
-			{
-				"city": "Kozhikode",
-				"district": "Kozhikode",
-				"state": "Kerala",
-				"country": "India",
-				"type": "headquarters",
-				"tech_park": "Cyberpark Kozhikode",
-				"source": "https://mojgenie.com/contact"
-			}
-		],
-		"category": ["IT Services"],
-		"careers": "https://mojgenie.com/career",
-		"socials": {
-			"linkedin": "https://www.linkedin.com/company/mojgenieitsolutions/",
-			"instagram": "https://www.instagram.com/mojgenieitsolutions",
-			"facebook": "https://www.facebook.com/mojgenieitsolutions"
-		}
-	},
-	{
-		"name": "Mozilor",
-		"website": "https://www.mozilor.com/",
-		"headquarters": {
-			"city": "Milton Keynes",
-			"state": "England",
-			"country": "England"
-		},
-		"locations": [
-			{
-				"city": "Kozhikode",
-				"district": "Kozhikode",
-				"state": "Kerala",
-				"country": "India",
-				"type": "office",
-				"tech_park": "UL CyberPark",
-				"source": "https://www.mozilor.com/contact-us/"
-			},
-			{
-				"city": "Kochi",
-				"district": "Ernakulam",
-				"state": "Kerala",
-				"country": "India",
-				"type": "office",
-				"tech_park": "InfoPark Phase 2",
-				"source": "https://www.mozilor.com/contact-us/"
-			}
-		],
-		"category": ["IT Services"],
-		"careers": "https://www.mozilor.com/careers/",
-		"socials": {
-			"linkedin": "https://www.linkedin.com/company/mozilor/",
-			"x": "https://x.com/mozilor",
-			"instagram": "https://www.instagram.com/mozilorofficial/",
-			"facebook": "https://www.facebook.com/mozilor"
-		}
-	},
-	{
-		"name": "MYM Infotech LLP",
-		"website": "https://myminfotech.com/",
-		"headquarters": {
-			"city": "Kozhikode",
-			"state": "Kerala",
-			"country": "India"
-		},
-		"locations": [
-			{
-				"city": "Kozhikode",
-				"district": "Kozhikode",
-				"state": "Kerala",
-				"country": "India",
-				"type": "headquarters",
-				"tech_park": "Cyberpark Kozhikode",
-				"source": "https://myminfotech.com/contact"
-			}
-		],
-		"category": ["IT Services"],
-		"careers": "https://myminfotech.com/careers",
-		"socials": {
-			"linkedin": "https://www.linkedin.com/company/mym-infotech/"
-		}
-	},
-	{
-		"name": "Nestager Technologies Pvt Ltd",
-		"website": "https://www.netstager.com/",
-		"headquarters": {
-			"city": "Kozhikode",
-			"state": "Kerala",
-			"country": "India"
-		},
-		"locations": [
-			{
-				"city": "Kozhikode",
-				"district": "Kozhikode",
-				"state": "Kerala",
-				"country": "India",
-				"type": "headquarters",
-				"tech_park": "UL CyberPark",
-				"source": "https://www.netstager.com/contact-us/"
-			}
-		],
-		"category": ["IT Services"],
-		"careers": "https://www.netstager.com/careers/",
-		"socials": {
-			"linkedin": "https://www.linkedin.com/company/netstager/",
-			"x": "https://x.com/Netstager",
-			"instagram": "https://www.instagram.com/netstagertechnologies/",
-			"facebook": "https://www.facebook.com/NetStager/",
-			"youtube": "https://www.youtube.com/user/Netstager"
-		}
-	},
-	{
-		"name": "North Metrix",
-		"website": "https://www.northmetrix.com",
-		"headquarters": {
-			"city": "Kozhikode",
-			"state": "Kerala",
-			"country": "India"
-		},
-		"locations": [
-			{
-				"city": "Kozhikode",
-				"district": "Kozhikode",
-				"state": "Kerala",
-				"country": "India",
-				"type": "headquarters",
-				"tech_park": "Cyberpark Kozhikode",
-				"source": "https://www.linkedin.com/company/north-metrix/about/"
-			}
-		],
-		"category": ["IT Services"],
-		"socials": {
-			"linkedin": "https://www.linkedin.com/company/north-metrix/"
-		}
-	},
-	{
-		"name": "Nucore",
-		"website": "https://www.nucore.in/",
-		"headquarters": {
-			"city": "Kozhikode",
-			"state": "Kerala",
-			"country": "India"
-		},
-		"locations": [
-			{
-				"city": "Kozhikode",
-				"district": "Kozhikode",
-				"state": "Kerala",
-				"country": "India",
-				"type": "headquarters",
-				"tech_park": "UL CyberPark",
-				"source": "https://www.nucore.in/"
-			}
-		],
-		"category": ["IT Services"],
-		"careers": "https://www.nucore.in/vacancies/",
-		"socials": {
-			"linkedin": "https://www.linkedin.com/company/nucoresoftware/",
-			"x": "https://x.com/nucoreindia",
-			"facebook": "https://www.facebook.com/NucoreSoftwareSolutions"
-		}
-	},
-	{
-		"name": "Odox SoftHub LLP",
-		"website": "https://odoxsofthub.com/",
-		"headquarters": {
-			"city": "Kozhikode",
-			"state": "Kerala",
-			"country": "India"
-		},
-		"locations": [
-			{
-				"city": "Kozhikode",
-				"district": "Kozhikode",
-				"state": "Kerala",
-				"country": "India",
-				"type": "headquarters",
-				"tech_park": "Cyberpark Kozhikode",
-				"source": "https://odoxsofthub.com/"
-			}
-		],
-		"category": ["IT Services"],
-		"socials": {
-			"linkedin": "https://www.linkedin.com/company/odoo-erp-implementation-experts-odox-softhub",
-			"x": "https://x.com/Odoxsofthub",
-			"instagram": "https://www.instagram.com/odox_softhub",
-			"facebook": "https://www.facebook.com/odoxsofthubfb",
-			"youtube": "https://www.youtube.com/@odoxsofthubllp"
-		}
-	},
-	{
-		"name": "Ontash India Technoologies Pvt Ltd",
-		"website": "https://ontash.net/in/index",
-		"headquarters": {
-			"city": "Rochelle Park",
-			"state": "New Jersey",
-			"country": "USA"
-		},
-		"locations": [
-			{
-				"city": "Kozhikode",
-				"district": "Kozhikode",
-				"state": "Kerala",
-				"country": "India",
-				"type": "office",
-				"tech_park": "Kozhikode",
-				"source": "https://ontash.net/in/contact"
-			}
-		],
-		"category": ["IT Services"],
-		"careers": "https://ontash.net/jobs",
-		"socials": {
-			"linkedin": "https://www.linkedin.com/company/ontash/",
-			"x": "https://x.com/OntashInc",
-			"facebook": "https://www.facebook.com/ontashsystems"
-		}
-	},
-	{
-		"name": "PFactorial Technologies Pvt Ltd",
-		"website": "https://pfactorial.ai/",
-		"headquarters": {
-			"city": "Kozhikode",
-			"state": "Kerala",
-			"country": "India"
-		},
-		"locations": [
-			{
-				"city": "Kozhikode",
-				"district": "Kozhikode",
-				"state": "Kerala",
-				"country": "India",
-				"type": "headquarters",
-				"tech_park": "Cyberpark Kozhikode",
-				"source": "https://www.linkedin.com/company/pfactorial-technologies-pvt-ltd/about"
-			}
-		],
-		"category": ["IT Services"],
-		"careers": "https://pfactorial.ai/career",
-		"socials": {
-			"linkedin": "https://www.linkedin.com/company/pfactorial-technologies-pvt-ltd/",
-			"instagram": "https://www.instagram.com/pfactorial_technologies/"
-		}
-	},
-	{
-		"name": "Pixbit Solutions LLP",
-		"website": "https://pixbitsolutions.com/",
-		"headquarters": {
-			"city": "Dubai",
-			"state": "Dubai",
-			"country": "UAE"
-		},
-		"locations": [
-			{
-				"city": "Kozhikode",
-				"district": "Kozhikode",
-				"state": "Kerala",
-				"country": "India",
-				"type": "office",
-				"tech_park": "Cyberpark Kozhikode",
-				"source": "https://pixbitsolutions.com/about-us#locations"
-			}
-		],
-		"category": ["IT Services", "Software Development"],
-		"socials": {
-			"linkedin": "https://www.linkedin.com/company/pixbit-solutions/",
-			"instagram": "https://www.instagram.com/pixbitsolutions",
-			"facebook": "https://www.facebook.com/pixbitsolution"
-		}
-	},
-	{
-		"name": "PlaySpots",
-		"website": "https://www.playspots.in",
-		"headquarters": {
-			"city": "Kozhikode",
-			"state": "Kerala",
-			"country": "India"
-		},
-		"locations": [
-			{
-				"city": "Kozhikode",
-				"district": "Kozhikode",
-				"state": "Kerala",
-				"country": "India",
-				"type": "headquarters",
-				"tech_park": "UL Cyberpark",
-				"source": "https://www.playspots.in"
-			}
-		],
-		"category": ["Sports", "Product Company"],
-		"careers": "https://www.playspots.in/careers/",
-		"socials": {
-			"linkedin": "https://www.linkedin.com/company/playspotsapp/",
-			"x": "https://x.com/playspotsapp",
-			"instagram": "https://www.instagram.com/playspotsapp/",
-			"facebook": "https://www.facebook.com/playSpotsApp",
-			"youtube": "https://www.youtube.com/@playspotsapp1733"
-		}
-	},
-	{
-		"name": "Proaims IoT Solutions LLP",
-		"website": "https://proaims.com/",
-		"headquarters": {
-			"city": "Kozhikode",
-			"state": "Kerala",
-			"country": "India"
-		},
-		"locations": [
-			{
-				"city": "Kozhikode",
-				"district": "Kozhikode",
-				"state": "Kerala",
-				"country": "India",
-				"type": "headquarters",
-				"tech_park": "UL CyberPark",
-				"source": "https://proaims.com/career"
-			}
-		],
-		"category": ["IT Services"],
-		"careers": "https://proaims.com/career",
-		"socials": {
-			"linkedin": "https://www.linkedin.com/company/proaimsiot/",
-			"instagram": "https://www.instagram.com/proaims/"
-		}
-	},
-	{
-		"name": "Protected Harbor",
-		"website": "https://protectedharbor.com/",
-		"headquarters": {
-			"city": "New York",
-			"state": "New York",
-			"country": "USA"
-		},
-		"locations": [
-			{
-				"city": "Kozhikode",
-				"district": "Kozhikode",
-				"state": "Kerala",
-				"country": "India",
-				"type": "office",
-				"tech_park": "Cyberpark Kozhikode",
-				"source": "https://cyberparks.in/companies-at-park/"
-			}
-		],
-		"category": ["Network Security", "IT Services"],
-		"socials": {
-			"linkedin": "https://www.linkedin.com/company/protectedharbor/",
-			"x": "https://x.com/protectedharbor",
-			"instagram": "https://www.instagram.com/protectedharbor",
-			"facebook": "https://www.facebook.com/protectedharbor"
-		}
-	},
-	{
-		"name": "QBurst",
-		"website": "https://www.qburst.com",
-		"headquarters": {
-			"city": "Chantilly",
-			"state": "Virginia",
-			"country": "USA"
-		},
-		"locations": [
-			{
-				"city": "Kozhikode",
-				"district": "Kozhikode",
-				"state": "Kerala",
-				"country": "India",
-				"type": "office",
-				"tech_park": "UL CyberPark",
-				"source": "https://www.qburst.com/en-in/company/contact/"
-			},
-			{
-				"city": "Kochi",
-				"district": "Ernakulam",
-				"state": "Kerala",
-				"country": "India",
-				"type": "office",
-				"tech_park": "Lulu Cyber Tower",
-				"source": "https://www.qburst.com/en-in/company/contact/"
-			},
-			{
-				"city": "Koratty",
-				"district": "Thrissur",
-				"state": "Kerala",
-				"country": "India",
-				"type": "office",
-				"tech_park": "Infopark Thrissur",
-				"source": "https://www.qburst.com/en-in/company/contact/"
-			},
-			{
-				"city": "Trivandrum",
-				"district": "Thiruvananthapuram",
-				"state": "Kerala",
-				"country": "India",
-				"type": "office",
-				"tech_park": "Technopark Phase I",
-				"source": "https://www.qburst.com/en-in/company/contact/"
-			},
-			{
-				"city": "Trivandrum",
-				"district": "Thiruvananthapuram",
-				"state": "Kerala",
-				"country": "India",
-				"type": "office",
-				"source": "https://www.qburst.com/en-in/company/contact/"
-			},
-			{
-				"city": "Trivandrum",
-				"district": "Thiruvananthapuram",
-				"state": "Kerala",
-				"country": "India",
-				"type": "office",
-				"tech_park": "Technopark Phase III",
-				"source": "https://www.qburst.com/en-in/company/contact/"
-			},
-			{
-				"city": "Kochi",
-				"district": "Ernakulam",
-				"state": "Kerala",
-				"country": "India",
-				"type": "office",
-				"tech_park": "Infopark Phase I",
-				"source": "https://www.qburst.com/en-in/company/contact/"
-			}
-		],
-		"category": ["IT Services"],
-		"careers": "https://www.qburst.com/en-in/company/career/openings/",
-		"socials": {
-			"linkedin": "https://www.linkedin.com/company/qburst/",
-			"x": "https://x.com/QBurst",
-			"instagram": "https://www.instagram.com/qburstlife",
-			"facebook": "https://www.facebook.com/QBurst",
-			"youtube": "https://www.youtube.com/@qburst"
-		}
-	},
-	{
-		"name": "retailcloud",
-		"website": "http://www.retailcloud.com/",
-		"headquarters": {
-			"city": "Concord",
-			"state": "California",
-			"country": "USA"
-		},
-		"locations": [
-			{
-				"city": "Kozhikode",
-				"district": "Kozhikode",
-				"state": "Kerala",
-				"country": "India",
-				"type": "office",
-				"tech_park": "UL CyberPark",
-				"source": "https://retailcloud.com/contact-us/"
-			}
-		],
-		"category": ["IT Services", "Retail"],
-		"careers": "https://retailcloud.com/career/",
-		"socials": {
-			"linkedin": "https://www.linkedin.com/company/retailcloud/",
-			"instagram": "https://www.instagram.com/retailcloud_official/",
-			"facebook": "https://www.facebook.com/retailmadesimple/"
-		}
-	},
-	{
-		"name": "Sapling Creations",
-		"website": "https://saplingcreations.com/",
-		"headquarters": {
-			"city": "Kozhikode",
-			"state": "Kerala",
-			"country": "India"
-		},
-		"locations": [
-			{
-				"city": "Kozhikode",
-				"district": "Kozhikode",
-				"state": "Kerala",
-				"country": "India",
-				"type": "headquarters",
-				"tech_park": "Cyberpark Kozhikode",
-				"source": "https://saplingcreations.com/"
-			}
-		],
-		"category": ["IT Services"],
-		"careers": "https://saplingcreations.com/careers/",
-		"socials": {
-			"linkedin": "https://www.linkedin.com/company/sapling-creations",
-			"x": "https://x.com/sapling_creatio",
-			"instagram": "https://www.instagram.com/saplingcreations_",
-			"facebook": "https://www.facebook.com/SaplingCreation/"
-		}
-	},
-	{
-		"name": "Sizcom Digital",
-		"website": "https://www.sizcomdigital.com/",
-		"headquarters": {
-			"city": "Kozhikode",
-			"state": "Kerala",
-			"country": "India"
-		},
-		"locations": [
-			{
-				"city": "Kozhikode",
-				"district": "Kozhikode",
-				"state": "Kerala",
-				"country": "India",
-				"type": "office",
-				"tech_park": "UL CyberPark",
-				"source": "https://www.sizcomdigital.com/contact.html"
-			}
-		],
-		"category": ["IT Services"],
-		"socials": {
-			"linkedin": "https://www.linkedin.com/company/sizcomdigital/",
-			"x": "https://x.com/SizcomD",
-			"instagram": "https://www.instagram.com/sizcom_digital/"
-		}
-	},
-	{
-		"name": "SkyBook Global",
-		"website": "https://skybookglobal.com/",
-		"headquarters": {
-			"city": "Kozhikode",
-			"state": "Kerala",
-			"country": "India"
-		},
-		"locations": [
-			{
-				"city": "Kozhikode",
-				"district": "Kozhikode",
-				"state": "Kerala",
-				"country": "India",
-				"type": "headquarters",
-				"tech_park": "UL CyberPark",
-				"source": "https://skybookglobal.com"
-			}
-		],
-		"category": ["Finance Services", "IT Services", "Travel"],
-		"careers": "https://skybookglobal.com/careers/",
-		"socials": {
-			"linkedin": "https://www.linkedin.com/company/skybookglobal/",
-			"x": "https://x.com/Skybookgbl",
-			"instagram": "https://www.instagram.com/skybookglobal",
-			"facebook": "https://www.facebook.com/skybookglobal"
-		}
-	},
-	{
-		"name": "Soxo",
-		"website": "https://soxo.in/",
-		"headquarters": {
-			"city": "Kozhikode",
-			"state": "Kerala",
-			"country": "India"
-		},
-		"locations": [
-			{
-				"city": "Kozhikode",
-				"district": "Kozhikode",
-				"state": "Kerala",
-				"country": "India",
-				"type": "headquarters",
-				"tech_park": "Cyberpark Kozhikode",
-				"source": "https://soxo.in/"
-			}
-		],
-		"category": ["Sofware Development", "IT Services"],
-		"careers": "https://soxo.in/career.html",
-		"socials": {
-			"linkedin": "https://www.linkedin.com/company/soxo"
-		}
-	},
-	{
-		"name": "Stackroots Technology Solutions Pvt Ltd",
-		"website": "https://www.stackroots.in/",
-		"headquarters": {
-			"city": "Kozhikode",
-			"state": "Kerala",
-			"country": "India"
-		},
-		"locations": [
-			{
-				"city": "Kozhikode",
-				"district": "Kozhikode",
-				"state": "Kerala",
-				"country": "India",
-				"type": "headquarters",
-				"tech_park": "UL CyberPark",
-				"source": "https://www.stackroots.in/"
-			}
-		],
-		"category": ["IT Services", "Software Development"],
-		"careers": "https://www.stackroots.in/careers",
-		"socials": {
-			"linkedin": "https://www.linkedin.com/company/stackroots-technology-solutions/",
-			"instagram": "https://www.instagram.com/stackroots.technologies",
-			"facebook": "https://www.facebook.com/stackrootstechnology"
-		}
-	},
-	{
-		"name": "Synosys",
-		"website": "https://synosys.ai/",
-		"locations": [
-			{
-				"city": "Kozhikode",
-				"district": "Kozhikode",
-				"state": "Kerala",
-				"country": "India",
-				"type": "office",
-				"tech_park": "UL CyberPark",
-				"source": "https://synosys.ai/contact-us/"
-			}
-		],
-		"category": ["IT Services"],
-		"socials": {
-			"linkedin": "https://www.linkedin.com/company/synosys/",
-			"instagram": "https://www.instagram.com/synosys_official"
-		}
-	},
-	{
-		"name": "Tata Elxsi",
-		"website": "https://www.tataelxsi.com",
-		"headquarters": {
-			"city": "Bangalore",
-			"state": "Karnataka",
-			"country": "India"
-		},
-		"locations": [
-			{
-				"city": "Trivandrum",
-				"district": "Thiruvananthapuram",
-				"state": "Kerala",
-				"country": "India",
-				"type": "office",
-				"tech_park": "Technopark Phase I",
-				"source": "https://www.tataelxsi.com/contact-us"
-			},
-			{
-				"city": "Kozhikode",
-				"district": "Kozhikode",
-				"state": "Kerala",
-				"country": "India",
-				"type": "office",
-				"tech_park": "UL CyberPark",
-				"source": "https://www.tataelxsi.com/contact-us"
-			}
-		],
-		"category": ["IT Services"],
-		"careers": "https://www.tataelxsi.com/careers/job-openings",
-		"socials": {
-			"linkedin": "https://www.linkedin.com/company/tataelxsi",
-			"x": "https://x.com/tataelxsi",
-			"instagram": "https://www.instagram.com/tataelxsi_worldwide/",
-			"facebook": "https://www.facebook.com/ElxsiTata",
-			"youtube": "https://www.youtube.com/channel/UCHr9K9n0INe57n39WJOUeiQ"
-		}
-	},
-	{
-		"name": "Techlogica IT DT Solutions",
-		"website": "http://www.techlogica.com/",
-		"headquarters": {
-			"city": "Kozhikode",
-			"state": "Kerala",
-			"country": "India"
-		},
-		"locations": [
-			{
-				"city": "Kozhikode",
-				"district": "Kozhikode",
-				"state": "Kerala",
-				"country": "India",
-				"type": "headquarters",
-				"tech_park": "Cyberpark Kozhikode",
-				"source": "https://techlogica.com"
-			}
-		],
-		"category": ["IT Services"],
-		"careers": "https://techlogica.com/join-our-team/",
-		"socials": {
-			"linkedin": "https://www.linkedin.com/company/techlogica-it-dt-solutions/",
-			"instagram": "https://www.instagram.com/techlogicaitdt/",
-			"facebook": "https://www.facebook.com/techlogicaindia"
-		}
-	},
-	{
-		"name": "Technaureus Info Solutions Pvt Ltd",
-		"website": "https://www.technaureus.com/",
-		"headquarters": {
-			"city": "Kozhikode",
-			"state": "Kerala",
-			"country": "India"
-		},
-		"locations": [
-			{
-				"city": "Kozhikode",
-				"district": "Kozhikode",
-				"state": "Kerala",
-				"country": "India",
-				"type": "headquarters",
-				"tech_park": "Cyberpark Kozhikode",
-				"source": "https://www.technaureus.com/contact/"
-			}
-		],
-		"category": ["IT Services"],
-		"careers": "https://www.technaureus.com/careers/",
-		"socials": {
-			"linkedin": "https://www.linkedin.com/company/technaureus-info-solutions/",
-			"x": "https://x.com/technaureus",
-			"instagram": "https://www.instagram.com/technaureus/",
-			"facebook": "https://www.facebook.com/technaureus/",
-			"youtube": "https://www.youtube.com/channel/UChusfuYvl4Xbf7-RLP5hHFg/"
-		}
-	},
-	{
-		"name": "Technical Xperts Group",
-		"website": "https://txglive.com/",
-		"headquarters": {
-			"city": "Kozhikode",
-			"state": "Kerala",
-			"country": "India"
-		},
-		"locations": [
-			{
-				"city": "Kozhikode",
-				"district": "Kozhikode",
-				"state": "Kerala",
-				"country": "India",
-				"type": "headquarters",
-				"tech_park": "HILITE Business Park Phahse II",
-				"source": "https://txglive.com/contact-us/"
-			},
-			{
-				"city": "Kozhikode",
-				"district": "Kozhikode",
-				"state": "Kerala",
-				"country": "India",
-				"type": "office",
-				"tech_park": "Cyberpark Kozhikode",
-				"source": "https://txglive.com/contact-us/"
-			}
-		],
-		"category": ["Construction"],
-		"careers": "https://txglive.com/careers/",
-		"socials": {
-			"linkedin": "https://www.linkedin.com/company/technicalxpertsgroup-txg/",
-			"x": "https://x.com/techxpertsgroup",
-			"instagram": "https://www.instagram.com/technicalxpertsgrouptxg",
-			"facebook": "https://www.facebook.com/technicalxpertsgrouptxg/",
-			"youtube": "https://www.youtube.com/@technical-xperts-group_txg"
-		}
-	},
-	{
-		"name": "Techtadd",
-		"website": "https://techtadd.in/",
-		"locations": [
-			{
-				"city": "Kozhikode",
-				"district": "Kozhikode",
-				"state": "Kerala",
-				"country": "India",
-				"type": "office",
-				"tech_park": "UL CyberPark",
-				"source": "https://techtadd.in/contact-us/"
-			}
-		],
-		"category": ["Advertising", "Digital Marketing"],
-		"careers": "https://techtadd.in/careers/",
-		"socials": {
-			"linkedin": "https://www.linkedin.com/company/techtadd-india/",
-			"x": "https://x.com/Techtaddindia",
-			"instagram": "https://www.instagram.com/techtaddindia",
-			"facebook": "https://www.facebook.com/Techtaddindia",
-			"youtube": "https://www.youtube.com/@Techtaddindia"
-		}
-	},
-	{
-		"name": "Tigabits Technologies",
-		"website": "http://www.tigabits.com/",
-		"headquarters": {
-			"city": "Kozhikode",
-			"state": "Kerala",
-			"country": "India"
-		},
-		"locations": [
-			{
-				"city": "Kozhikode",
-				"district": "Kozhikode",
-				"state": "Kerala",
-				"country": "India",
-				"type": "headquarters",
-				"tech_park": "Cyberpark Kozhikode",
-				"source": "https://www.linkedin.com/company/tigabits-technologies-llp/about"
-			}
-		],
-		"category": ["Software Development", "IT Services"],
-		"careers": "https://tigabits.com/careers",
-		"socials": {
-			"linkedin": "https://www.linkedin.com/company/tigabits-technologies-llp/",
-			"x": "https://x.com/tigabits",
-			"instagram": "https://www.instagram.com/tigabits/",
-			"facebook": "https://www.facebook.com/tigabitstechnologies",
-			"youtube": "https://www.youtube.com/channel/UCpoBvMoVaJEvLKBjuANudOw"
-		}
-	},
-	{
-		"name": "Times World Media and Technology Solutions Pvt Ltd",
-		"website": "https://www.timesworld.com/",
-		"headquarters": {
-			"city": "Dubai",
-			"state": "Dubai",
-			"country": "UAE"
-		},
-		"locations": [
-			{
-				"city": "Kozhikode",
-				"district": "Kozhikode",
-				"state": "Kerala",
-				"country": "India",
-				"type": "office",
-				"tech_park": "Cyberpark Kozhikode",
-				"source": "https://www.timesworld.com/contact"
-			},
-			{
-				"city": "Trivandrum",
-				"district": "Thiruvananthapuram",
-				"state": "Kerala",
-				"country": "India",
-				"type": "office",
-				"tech_park": "Technopark Phase III",
-				"source": "https://www.timesworld.com/contact"
-			}
-		],
-		"category": ["IT Services"],
-		"careers": "https://www.timesworld.com/careers",
-		"socials": {
-			"linkedin": "https://www.linkedin.com/company/timesworld-technologies/",
-			"instagram": "https://www.instagram.com/timesworld.ig/",
-			"facebook": "https://www.facebook.com/timesworldtech/"
-		}
-	},
-	{
-		"name": "Tragon Media Pvt Ltd",
-		"website": "https://trogonmedia.com/",
-		"headquarters": {
-			"city": "Kozhikode",
-			"state": "Kerala",
-			"country": "India"
-		},
-		"locations": [
-			{
-				"city": "Kozhikode",
-				"district": "Kozhikode",
-				"state": "Kerala",
-				"country": "India",
-				"type": "headquarters",
-				"tech_park": "UL CyberPark",
-				"source": "https://trogonmedia.com/contact"
-			}
-		],
-		"category": ["IT Services"],
-		"careers": "https://trogonmedia.com/career",
-		"socials": {
-			"linkedin": "https://www.linkedin.com/company/trogonmedia/",
-			"x": "https://x.com/trogonmedia",
-			"instagram": "https://www.instagram.com/trogonmedia/",
-			"facebook": "https://www.facebook.com/TrogonMedia/"
-		}
-	},
-	{
-		"name": "ULTS Technology Solutions Pvt Ltd",
-		"website": "https://www.ultsglobal.com",
-		"headquarters": {
-			"city": "Kozhikode",
-			"state": "Kerala",
-			"country": "India"
-		},
-		"locations": [
-			{
-				"city": "Kozhikode",
-				"district": "Kozhikode",
-				"state": "Kerala",
-				"country": "India",
-				"type": "headquarters",
-				"tech_park": "UL CyberPark",
-				"source": "https://www.ultsglobal.com"
-			}
-		],
-		"category": ["IT Services"],
-		"careers": "https://www.ultsglobal.com/career",
-		"socials": {
-			"linkedin": "https://www.linkedin.com/company/ul-technology-solution",
-			"x": "https://x.com/ultechnology",
-			"facebook": "https://www.facebook.com/ULTechnologySolutions/"
-		}
-	},
-	{
-		"name": "Veuz Concepts",
-		"website": "http://www.veuzconcepts.com/",
-		"headquarters": {
-			"city": "Jeddah",
-			"state": "Saudi Arabia",
-			"country": "UAE"
-		},
-		"locations": [
-			{
-				"city": "Kozhikode",
-				"district": "Kozhikode",
-				"state": "Kerala",
-				"country": "India",
-				"type": "office",
-				"tech_park": "Cyberpark Kozhikode",
-				"source": "https://www.linkedin.com/company/veuzconcepts/about/"
-			},
-			{
-				"city": "Kozhi",
-				"district": "Ernakulam",
-				"state": "Kerala",
-				"country": "India",
-				"type": "office",
-				"tech_park": "Technozone Business Park",
-				"source": "https://www.linkedin.com/company/veuzconcepts/about/"
-			}
-		],
-		"category": ["IT Services"],
-		"careers": "https://careers.veuzconcepts.com/",
-		"socials": {
-			"linkedin": "https://www.linkedin.com/company/veuzconcepts/",
-			"x": "https://x.com/VeuzConcepts",
-			"instagram": "https://www.instagram.com/veuzconcepts/",
-			"facebook": "https://www.facebook.com/veuzconcepts/",
-			"youtube": "https://www.youtube.com/@VEUZCONCEPTS/"
-		}
-	},
-	{
-		"name": "Vikn Codes",
-		"website": "https://www.vikncodes.com/",
-		"headquarters": {
-			"city": "Kozhikode",
-			"state": "Kerala",
-			"country": "India"
-		},
-		"locations": [
-			{
-				"city": "Kozhikode",
-				"district": "Kozhikode",
-				"state": "Kerala",
-				"country": "India",
-				"type": "headquarters",
-				"tech_park": "Cyberpark Kozhikode",
-				"source": "https://www.vikncodes.com/contact"
-			}
-		],
-		"category": ["IT Services"],
-		"careers": "https://www.vikncodes.com/careers",
-		"socials": {
-			"linkedin": "https://www.linkedin.com/company/vikncodes",
-			"x": "https://x.com/ViknCodes",
-			"instagram": "https://www.instagram.com/vikncodes/",
-			"facebook": "https://www.facebook.com/vikncodesllp"
-		}
-	},
-	{
-		"name": "Vinam Solutions Pvt Ltd",
-		"website": "http://www.vinam.in/",
-		"headquarters": {
-			"city": "Kozhikode",
-			"state": "Kerala",
-			"country": "India"
-		},
-		"locations": [
-			{
-				"city": "Kozhikode",
-				"district": "Kozhikode",
-				"state": "Kerala",
-				"country": "India",
-				"type": "headquarters",
-				"tech_park": "HILITE Business Park Kozhikode",
-				"source": "https://www.linkedin.com/company/vinam-solutions-pvt-ltd/about/"
-			},
-			{
-				"city": "Kozhikode",
-				"district": "Kozhikode",
-				"state": "Kerala",
-				"country": "India",
-				"type": "office",
-				"tech_park": "Cyberpark Kozhikode",
-				"source": "https://www.linkedin.com/company/vinam-solutions-pvt-ltd/about/"
-			}
-		],
-		"category": ["IT Services"],
-		"careers": "https://www.vinamsolutions.com/career/",
-		"socials": {
-			"linkedin": "https://www.linkedin.com/company/vinam-solutions-pvt-ltd/",
-			"x": "https://x.com/vinamsolutions",
-			"facebook": "https://www.facebook.com/vinamsolutions"
-		}
-	},
-	{
-		"name": "Wattlercorp Cybersecurity Labs LLP",
-		"website": "https://www.wattlecorp.com/",
-		"headquarters": {
-			"city": "Dubai",
-			"state": "Dubai",
-			"country": "UAE"
-		},
-		"locations": [
-			{
-				"city": "Kozhikode",
-				"district": "Kozhikode",
-				"state": "Kerala",
-				"country": "India",
-				"type": "office",
-				"tech_park": "Cyberpark Kozhikode",
-				"source": "https://www.wattlecorp.com/in/contact/"
-			},
-			{
-				"city": "Kochi",
-				"district": "Ernakulam",
-				"state": "Kerala",
-				"country": "India",
-				"type": "office",
-				"source": "https://www.wattlecorp.com/in/contact/"
-			},
-			{
-				"city": "Trivandrum",
-				"district": "Thiruvananthapuram",
-				"state": "Kerala",
-				"country": "India",
-				"type": "office",
-				"source": "https://www.wattlecorp.com/in/contact/"
-			}
-		],
-		"category": ["IT Services", "Cyber Security"],
-		"careers": "https://www.wattlecorp.com/career/",
-		"socials": {
-			"linkedin": "https://www.linkedin.com/company/wattlecorp/",
-			"x": "https://x.com/wattlecorp",
-			"instagram": "https://www.instagram.com/wattlecorp_/",
-			"facebook": "https://www.facebook.com/wattlecorp",
-			"youtube": "https://www.youtube.com/channel/UCEh7QPWgqktIHMWKmUGgojg"
-		}
-	},
-	{
-		"name": "WelkinWits Technologies LLP",
-		"website": "https://www.welkinwitstech.com/",
-		"headquarters": {
-			"city": "Kozhikode",
-			"state": "Kerala",
-			"country": "India"
-		},
-		"locations": [
-			{
-				"city": "Kozhikode",
-				"district": "Kozhikode",
-				"state": "Kerala",
-				"country": "India",
-				"type": "headquarters",
-				"tech_park": "Cyberpark Kozhikode",
-				"source": "https://www.welkinwitstech.com/contact/"
-			}
-		],
-		"category": ["IT Services"],
-		"careers": "https://www.welkinwitstech.com/career/",
-		"socials": {
-			"linkedin": "https://www.linkedin.com/company/welkinwits-technologies-llp/",
-			"facebook": "https://www.facebook.com/welkinwits",
-			"youtube": "https://www.youtube.com/@welkinwitstechnologiesllp"
-		}
-	},
-	{
-		"name": "Yarddiant Web Lounge",
-		"website": "https://www.yarddiant.com/",
-		"headquarters": {
-			"city": "Kozhikode",
-			"state": "Kerala",
-			"country": "India"
-		},
-		"locations": [
-			{
-				"city": "Kozhikode",
-				"district": "Kozhikode",
-				"state": "Kerala",
-				"country": "India",
-				"type": "headquarters",
-				"tech_park": "Cyberpark Kozhikode",
-				"source": "https://www.yarddiant.com/contact.html"
-			}
-		],
-		"category": ["IT Services"],
-		"socials": {
-			"linkedin": "https://www.linkedin.com/company/yarddiant/"
-		}
-	},
-	{
-		"name": "YOUGotaGift",
-		"website": "https://yougotagift.com/",
-		"locations": [
-			{
-				"city": "Kozhikode",
-				"district": "Kozhikode",
-				"state": "Kerala",
-				"country": "India",
-				"type": "office",
-				"tech_park": "Cyberpark Kozhikode",
-				"source": "https://www.linkedin.com/company/yougotagift-com/"
-			}
-		],
-		"category": ["IT Services"],
-		"socials": {
-			"linkedin": "https://www.linkedin.com/company/yougotagift-com/",
-			"instagram": "https://www.instagram.com/yougotagift/",
-			"facebook": "https://www.facebook.com/yougotagift"
-		}
-	},
-	{
-		"name": "Zennode Technologies",
-		"website": "https://zennode.com/",
-		"headquarters": {
-			"city": "Kozhikode",
-			"state": "Kerala",
-			"country": "India"
-		},
-		"locations": [
-			{
-				"city": "Kozhikode",
-				"district": "Kozhikode",
-				"state": "Kerala",
-				"country": "India",
-				"type": "headquarters",
-				"tech_park": "Kozhikode",
-				"source": "https://zennode.com/"
-			}
-		],
-		"category": ["IT Services"],
-		"careers": "https://zennode.com/careers/",
-		"socials": {
-			"linkedin": "https://www.linkedin.com/company/zennode/",
-			"instagram": "https://www.instagram.com/zennode.tech/",
-			"facebook": "https://www.facebook.com/zennode.tech"
-		}
-	},
-	{
-		"name": "Zinfog Codelabs Pvt Ltd",
-		"website": "http://www.zinfog.com/",
-		"headquarters": {
-			"city": "Kozhikode",
-			"state": "Kerala",
-			"country": "India"
-		},
-		"locations": [
-			{
-				"city": "Kozhikode",
-				"district": "Kozhikode",
-				"state": "Kerala",
-				"country": "India",
-				"type": "headquarters",
-				"tech_park": "Cyberpark Kozhikode",
-				"source": "https://www.linkedin.com/company/zinfog-codelabs/about/"
-			}
-		],
-		"category": ["IT Services"],
-		"socials": {
-			"linkedin": "https://www.linkedin.com/company/zinfog-codelabs/"
-		}
-	},
-	{
-		"name": "Zoondia",
-		"website": "https://www.zoondia.com/",
-		"headquarters": {
-			"city": "Trivandrum",
-			"state": "Kerala",
-			"country": "India"
-		},
-		"locations": [
-			{
-				"city": "Trivandrum",
-				"district": "Thiruvananthapuram",
-				"state": "Kerala",
-				"country": "India",
-				"type": "headquarters",
-				"tech_park": "Technopark Phas II",
-				"source": "https://www.linkedin.com/company/zoondia-software-pvt-ltd/about/"
-			},
-			{
-				"city": "Kozhikode",
-				"district": "Kozhikode",
-				"state": "Kerala",
-				"country": "India",
-				"type": "office",
-				"tech_park": "Cyberpark Kozhikode",
-				"source": "https://www.linkedin.com/company/zoondia-software-pvt-ltd/about/"
-			}
-		],
-		"category": ["IT Services"],
-		"careers": "https://www.zoondia.com/careers/",
-		"socials": {
-			"linkedin": "https://www.linkedin.com/company/zoondia-software-pvt-ltd/",
-			"x": "https://x.com/zoondia",
-			"instagram": "https://www.instagram.com/zoondia/",
-			"facebook": "https://www.facebook.com/zoondia"
-		}
-	}
+  {
+    "name": "1074 Vectors",
+    "website": "https://1074vectors.com/",
+    "headquarters": {
+      "city": "Trivandrum",
+      "state": "Kerala",
+      "country": "India"
+    },
+    "locations": [
+      {
+        "city": "Trivandrum",
+        "district": "Thiruvananthapuram",
+        "state": "Kerala",
+        "country": "India",
+        "type": "headquarters",
+        "tech_park": "Technopark Phase I",
+        "source": "https://www.linkedin.com/company/1074-vectors/about/"
+      }
+    ],
+    "category": [
+      "Software Development"
+    ],
+    "socials": {
+      "linkedin": "https://www.linkedin.com/company/1074-vectors/"
+    }
+  },
+  {
+    "name": "ABANA Technology Pvt Ltd",
+    "website": "https://www.abanatechnology.com/",
+    "headquarters": {
+      "city": "Kozhikode",
+      "state": "Kerala",
+      "country": "India"
+    },
+    "locations": [
+      {
+        "city": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "country": "India",
+        "type": "headquarters",
+        "tech_park": "Cyberpark Kozhikode",
+        "source": "https://www.abanatechnology.com/contact.html"
+      }
+    ],
+    "category": [
+      "IT Services"
+    ],
+    "careers": "https://www.abanatechnology.com/career.html",
+    "socials": {
+      "linkedin": "https://www.linkedin.com/company/abanatech/",
+      "instagram": "https://www.instagram.com/abana_technology_family"
+    }
+  },
+  {
+    "name": "Acadeno Technologies Private Limited",
+    "website": "https://www.acadeno.com/",
+    "headquarters": {
+      "city": "Kozhikode",
+      "state": "Kerala",
+      "country": "India"
+    },
+    "locations": [
+      {
+        "city": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "country": "India",
+        "type": "headquarters",
+        "tech_park": "Cyberpark Kozhikode",
+        "source": "https://www.acadeno.com/#contact"
+      }
+    ],
+    "category": [
+      "IT Services"
+    ],
+    "socials": {
+      "linkedin": "https://www.linkedin.com/company/acadeno/"
+    }
+  },
+  {
+    "name": "Acodez IT Solutions",
+    "website": "https://acodez.in/",
+    "headquarters": {
+      "city": "Kozhikode",
+      "state": "Kerala",
+      "country": "India"
+    },
+    "locations": [
+      {
+        "city": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "country": "India",
+        "type": "headquarters",
+        "tech_park": "UL CyberPark",
+        "source": "https://www.linkedin.com/company/acodez-it-solutions/about/"
+      },
+      {
+        "city": "WestHill",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "country": "India",
+        "type": "office",
+        "source": "https://acodez.in/"
+      },
+      {
+        "city": "Kochi",
+        "district": "Ernakulam",
+        "state": "Kerala",
+        "country": "India",
+        "type": "office",
+        "source": "https://acodez.in/"
+      }
+    ],
+    "category": [
+      "IT Services"
+    ],
+    "careers": "https://acodez.in/careers/",
+    "socials": {
+      "linkedin": "https://www.linkedin.com/company/acodez-it-solutions/",
+      "x": "https://x.com/acodez",
+      "dribbble": "https://dribbble.com/acodez",
+      "behance": "https://www.behance.net/acodez",
+      "instagram": "https://www.instagram.com/acodezsolutions/",
+      "facebook": "https://www.facebook.com/Acodez"
+    }
+  },
+  {
+    "name": "Actionfi Technologies",
+    "website": "https://actionfi.com/",
+    "locations": [
+      {
+        "city": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "country": "India",
+        "type": "office",
+        "tech_park": "UL CyberPark",
+        "source": "https://actionfi.com/"
+      },
+      {
+        "city": "Kochi",
+        "district": "Ernakulam",
+        "state": "Kerala",
+        "country": "India",
+        "type": "office",
+        "source": "https://actionfi.com/"
+      }
+    ],
+    "category": [
+      "IT Services"
+    ],
+    "careers": "https://actionfi.com/career/",
+    "socials": {
+      "linkedin": "https://www.linkedin.com/company/actionfi",
+      "x": "https://x.com/actionfi_",
+      "facebook": "https://www.facebook.com/actionfi2015",
+      "youtube": "https://www.youtube.com/@actionfi"
+    }
+  },
+  {
+    "name": "Adam Finastra",
+    "website": "https://adamfinastra.tech/",
+    "headquarters": {
+      "city": "Kozhikode",
+      "state": "Kerala",
+      "country": "India"
+    },
+    "locations": [
+      {
+        "city": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "country": "India",
+        "type": "headquarters",
+        "tech_park": "Cyberpark Kozhikode",
+        "source": "https://adamfinastra.tech/contact"
+      }
+    ],
+    "category": [
+      "IT Services"
+    ],
+    "socials": {
+      "linkedin": "https://www.linkedin.com/company/adam-finastra/",
+      "instagram": "https://www.instagram.com/adamfinastra/"
+    }
+  },
+  {
+    "name": "Aerovative Technologies",
+    "website": "https://www.aerovative.com/",
+    "headquarters": {
+      "city": "Kozhikode",
+      "state": "Kerala",
+      "country": "India"
+    },
+    "locations": [
+      {
+        "city": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "country": "India",
+        "type": "headquarters",
+        "tech_park": "UL CyberPark",
+        "source": "https://www.aerovative.com/contact/"
+      }
+    ],
+    "category": [
+      "IT Services",
+      "Aviation"
+    ],
+    "careers": "https://www.aerovative.com/careers/",
+    "socials": {
+      "linkedin": "https://www.linkedin.com/company/aerovative",
+      "instagram": "https://www.instagram.com/aerovative_technologies",
+      "facebook": "https://www.facebook.com/aerovative"
+    }
+  },
+  {
+    "name": "Allianz Technology",
+    "website": "https://www.allianz.com/en.html",
+    "headquarters": {
+      "city": "Unterföhring",
+      "state": "Bavaria",
+      "country": "Germany"
+    },
+    "locations": [
+      {
+        "city": "Trivandrum",
+        "district": "Thiruvananthapuram",
+        "state": "Kerala",
+        "country": "India",
+        "type": "office",
+        "tech_park": "Technopark Phase III",
+        "source": "https://www.linkedin.com/company/allianz-technology/about/"
+      }
+    ],
+    "category": [
+      "IT Services"
+    ],
+    "careers": "https://careers.allianz.com/global/en/search-results",
+    "socials": {
+      "linkedin": "https://www.linkedin.com/company/allianz-technology/",
+      "instagram": "https://www.instagram.com/teamallianz/",
+      "facebook": "https://www.facebook.com/AllianzCareers/",
+      "youtube": "https://www.youtube.com/@Allianz"
+    }
+  },
+  {
+    "name": "Analystor Technologies",
+    "website": "https://www.analystortech.com/",
+    "headquarters": {
+      "city": "Kozhikode",
+      "state": "Kerala",
+      "country": "India"
+    },
+    "locations": [
+      {
+        "city": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "country": "India",
+        "type": "office",
+        "tech_park": "Cyberpark Kozhikode",
+        "source": "https://www.analystortech.com/contactus.html"
+      },
+      {
+        "city": "Trivandrum",
+        "district": "Thiruvananthapuram",
+        "state": "Kerala",
+        "country": "India",
+        "type": "office",
+        "tech_park": "Technopark Phase I",
+        "source": "https://www.analystortech.com/contactus.html"
+      }
+    ],
+    "category": [
+      "IT Services"
+    ],
+    "careers": "https://www.analystortech.com/careers.html",
+    "socials": {
+      "linkedin": "https://www.linkedin.com/company/analystor-technologies/",
+      "instagram": "https://www.instagram.com/analystortechnologies/"
+    }
+  },
+  {
+    "name": "AppSure Software Solutions Pvt Ltd",
+    "website": "https://www.appsure.in/",
+    "headquarters": {
+      "city": "Kozhikode",
+      "state": "Kerala",
+      "country": "India"
+    },
+    "locations": [
+      {
+        "city": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "country": "India",
+        "type": "headquarters",
+        "tech_park": "UL CyberPark",
+        "source": "https://www.linkedin.com/company/appsure-software-solutions/about/"
+      }
+    ],
+    "category": [
+      "IT Services"
+    ],
+    "careers": "https://www.appsure.in/Home/Career",
+    "socials": {
+      "linkedin": "https://www.linkedin.com/company/appsure-software-solutions/"
+    }
+  },
+  {
+    "name": "Artifitia Solutions LLP",
+    "website": "https://www.artifitia.com/",
+    "headquarters": {
+      "city": "Kozhikode",
+      "state": "Kerala",
+      "country": "India"
+    },
+    "locations": [
+      {
+        "city": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "country": "India",
+        "type": "headquarters",
+        "tech_park": "Cyberpark Kozhikode",
+        "source": "https://www.artifitia.com/"
+      }
+    ],
+    "category": [
+      "IT Services"
+    ],
+    "socials": {
+      "linkedin": "https://www.linkedin.com/company/artifitia-solutions"
+    }
+  },
+  {
+    "name": "Asterbyte Software Systems Pvt Ltd",
+    "website": "https://asterbyte.com/",
+    "headquarters": {
+      "city": "Noida",
+      "state": "Uttar Pradesh",
+      "country": "India"
+    },
+    "locations": [
+      {
+        "city": "Thalassery",
+        "district": "Kannur",
+        "state": "Kerala",
+        "country": "India",
+        "type": "office",
+        "source": "https://asterbyte.com/contact/"
+      },
+      {
+        "city": "Kochi",
+        "district": "Ernakulam",
+        "state": "Kerala",
+        "country": "India",
+        "type": "office",
+        "source": "https://asterbyte.com/contact/"
+      }
+    ],
+    "category": [
+      "IT Services"
+    ],
+    "careers": "https://asterbyte.com/careers/",
+    "socials": {
+      "linkedin": "https://www.linkedin.com/company/asterbyte-software-systems-private-limited/",
+      "x": "https://x.com/AsterbyteS",
+      "instagram": "https://www.instagram.com/asterbytesoftwaresystems/",
+      "facebook": "https://www.facebook.com/asterbytesoftwaresystems",
+      "youtube": "https://www.youtube.com/@asterbyte"
+    }
+  },
+  {
+    "name": "Aufait Technologies Pvt Ltd",
+    "website": "https://aufaittechnologies.com/",
+    "headquarters": {
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "country": "India"
+    },
+    "locations": [
+      {
+        "city": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "country": "India",
+        "type": "office",
+        "tech_park": "Cyberpark Kozhikode",
+        "source": "https://aufaittechnologies.com/get-touch/"
+      }
+    ],
+    "category": [
+      "IT Services"
+    ],
+    "careers": "https://aufaittechnologies.com/careers/",
+    "socials": {
+      "linkedin": "https://www.linkedin.com/company/aufait-technologies-pvt--ltd-/",
+      "x": "https://x.com/AufaitTech",
+      "instagram": "https://www.instagram.com/aufaittech/",
+      "facebook": "https://www.facebook.com/aufaittech"
+    }
+  },
+  {
+    "name": "Axel Technologies Pvt Ltd",
+    "website": "https://axeltechnologies.com/",
+    "headquarters": {
+      "city": "Kozhikode",
+      "state": "Kerala",
+      "country": "India"
+    },
+    "locations": [
+      {
+        "city": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "country": "India",
+        "type": "headquarters",
+        "tech_park": "Cyberpark Kozhikode",
+        "source": "https://www.linkedin.com/company/axeltechnologies/about/"
+      }
+    ],
+    "category": [
+      "IT Services"
+    ],
+    "careers": "https://axeltechnologies.com/careers",
+    "socials": {
+      "linkedin": "https://www.linkedin.com/company/axeltechnologies/",
+      "instagram": "https://www.instagram.com/axel_technologies/",
+      "facebook": "https://www.facebook.com/axeltechnologiespvtlimited/"
+    }
+  },
+  {
+    "name": "Bititude Technologies",
+    "website": "https://bititude.com/",
+    "headquarters": {
+      "city": "Kozhikode",
+      "state": "Kerala",
+      "country": "India"
+    },
+    "locations": [
+      {
+        "city": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "country": "India",
+        "type": "headquarters",
+        "tech_park": "UL CyberPark",
+        "source": "https://bititude.com/"
+      }
+    ],
+    "category": [
+      "IT Services"
+    ],
+    "careers": "https://hollow-astrodon-9b4.notion.site/Careers-at-Bititude-4ee44cd34a444703bd5a62df7ef8cecb",
+    "socials": {
+      "linkedin": "https://www.linkedin.com/company/bititude-technologies/",
+      "github": "https://github.com/bititude",
+      "x": "https://x.com/bititudetech",
+      "instagram": "https://www.instagram.com/bititude",
+      "facebook": "https://www.facebook.com/bititude"
+    }
+  },
+  {
+    "name": "Blackhawk Network",
+    "website": "https://www.bhnrewards.com/",
+    "locations": [
+      {
+        "city": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "country": "India",
+        "type": "office",
+        "tech_park": "UL CyberPark",
+        "source": "https://www.linkedin.com/company/blackhawk-network/"
+      }
+    ],
+    "category": [
+      "FinTech"
+    ],
+    "socials": {
+      "linkedin": "https://www.linkedin.com/company/blackhawk-network/",
+      "x": "https://x.com/BHNrewards"
+    }
+  },
+  {
+    "name": "BMS Estimating  Private Limited",
+    "website": "https://bmsestimating.com/",
+    "locations": [
+      {
+        "city": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "country": "India",
+        "type": "office",
+        "tech_park": "UL CyberPark",
+        "source": "https://www.linkedin.com/company/bms-estimating-private-limited/"
+      }
+    ],
+    "category": [
+      "Building and Construction"
+    ],
+    "socials": {
+      "linkedin": "https://www.linkedin.com/company/bms-estimating-private-limited/"
+    }
+  },
+  {
+    "name": "Bpract Software Solutions LLP",
+    "website": "https://bpract.com/",
+    "headquarters": {
+      "city": "Kozhikode",
+      "state": "Kerala",
+      "country": "India"
+    },
+    "locations": [
+      {
+        "city": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "country": "India",
+        "type": "headquarters",
+        "tech_park": "Cyberpark Kozhikode",
+        "source": "https://bpract.com/contact/"
+      }
+    ],
+    "category": [
+      "IT Services"
+    ],
+    "careers": "https://bpract.com/careers/",
+    "socials": {
+      "linkedin": "https://www.linkedin.com/company/bpract-software-solutions-llp",
+      "x": "https://x.com/bpract",
+      "instagram": "https://www.instagram.com/bpract/",
+      "facebook": "https://www.facebook.com/Bpract/"
+    }
+  },
+  {
+    "name": "Buchprufer Consultants LLP",
+    "website": "https://buchprufer.com/",
+    "headquarters": {
+      "city": "Kozhikode",
+      "state": "Kerala",
+      "country": "India"
+    },
+    "locations": [
+      {
+        "city": "Kochi",
+        "district": "Ernakulam",
+        "state": "Kerala",
+        "country": "India",
+        "type": "office",
+        "source": "https://buchprufer.com/contact-us/"
+      },
+      {
+        "city": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "country": "India",
+        "type": "headquarters",
+        "tech_park": "UL CyberPark",
+        "source": "https://buchprufer.com/contact-us/"
+      }
+    ],
+    "category": [
+      "Financial Services"
+    ],
+    "careers": "https://careers.buchprufer.com/job-openings/",
+    "socials": {
+      "linkedin": "https://www.linkedin.com/company/buchprufer-consultants-llp/",
+      "instagram": "https://www.instagram.com/buchprufer_consultants/",
+      "facebook": "https://www.facebook.com/buchprufer/",
+      "youtube": "https://www.youtube.com/channel/UC6zWPJEn8mDIFhIImDGz6Zw"
+    }
+  },
+  {
+    "name": "CADMUS Steel Detailing Services",
+    "website": "https://www.cadmussteel.com/",
+    "headquarters": {
+      "city": "Kozhikode",
+      "state": "Kerala",
+      "country": "India"
+    },
+    "locations": [
+      {
+        "city": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "country": "India",
+        "type": "headquarters",
+        "tech_park": "Cyberpark Kozhikode",
+        "source": "https://www.cadmussteel.com"
+      }
+    ],
+    "category": [
+      "Engineering Services"
+    ],
+    "careers": "https://www.cadmussteel.com/career",
+    "socials": {
+      "linkedin": "https://www.linkedin.com/company/cadmussteel/",
+      "instagram": "https://www.instagram.com/cadmussteel",
+      "facebook": "https://www.facebook.com/cadmussteel"
+    }
+  },
+  {
+    "name": "Coddle Technologies Pvt Ltd",
+    "website": "https://www.coddletech.com/",
+    "headquarters": {
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "country": "India"
+    },
+    "locations": [
+      {
+        "city": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "country": "India",
+        "type": "office",
+        "tech_park": "Cyberpark Kozhikode",
+        "source": "https://www.coddletech.com/contact-us"
+      }
+    ],
+    "category": [
+      "IT Services"
+    ],
+    "careers": "https://www.coddletech.com/careers",
+    "socials": {
+      "linkedin": "https://www.linkedin.com/company/coddletech",
+      "x": "https://x.com/coddletech",
+      "instagram": "https://www.instagram.com/coddletech",
+      "facebook": "https://www.facebook.com/coddletech/",
+      "youtube": "https://www.youtube.com/@coddletech"
+    }
+  },
+  {
+    "name": "CodeAce IT Solutions LLP",
+    "website": "https://codeace.com/",
+    "headquarters": {
+      "city": "Kozhikode",
+      "state": "Kerala",
+      "country": "India"
+    },
+    "locations": [
+      {
+        "city": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "country": "India",
+        "type": "headquarters",
+        "tech_park": "Cyberpark Kozhikode",
+        "source": "https://codeace.com/careers/"
+      }
+    ],
+    "category": [
+      "IT Services"
+    ],
+    "careers": "https://codeace.com/careers/",
+    "socials": {
+      "linkedin": "https://www.linkedin.com/company/codeace",
+      "instagram": "https://www.instagram.com/codeaceit/",
+      "facebook": "https://www.facebook.com/CodeAceIT",
+      "youtube": "https://www.youtube.com/channel/UCKLOzxG0-saHdMlBPUTjJag"
+    }
+  },
+  {
+    "name": "Codesap Technologies LLP",
+    "website": "https://www.codesap.com/",
+    "headquarters": {
+      "city": "Kozhikode",
+      "state": "Kerala",
+      "country": "India"
+    },
+    "locations": [
+      {
+        "city": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "country": "India",
+        "type": "headquarters",
+        "tech_park": "UL CyberPark",
+        "source": "https://www.codesap.com/"
+      }
+    ],
+    "category": [
+      "IT Services"
+    ],
+    "careers": "https://www.codesap.com/pg/career/",
+    "socials": {
+      "linkedin": "https://www.linkedin.com/company/codesap/",
+      "x": "https://x.com/codesap",
+      "instagram": "https://www.instagram.com/codesap/",
+      "facebook": "https://www.facebook.com/codesap/",
+      "youtube": "https://www.youtube.com/@codesaptechnologies"
+    }
+  },
+  {
+    "name": "Codilar Technologies",
+    "website": "https://www.codilar.com/",
+    "headquarters": {
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "country": "India"
+    },
+    "locations": [
+      {
+        "city": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "country": "India",
+        "type": "office",
+        "tech_park": "Cyberpark Kozhikode",
+        "source": "https://www.linkedin.com/company/codilar/about/"
+      }
+    ],
+    "category": [
+      "IT Services"
+    ],
+    "careers": "https://resource.codilar.com/jobs",
+    "socials": {
+      "linkedin": "https://www.linkedin.com/company/codilar/",
+      "x": "https://x.com/codilar",
+      "instagram": "https://www.instagram.com/hello_codilar/",
+      "facebook": "https://www.facebook.com/HelloCodilar/",
+      "youtube": "https://www.youtube.com/@CodilarTechnologiesPvtLtd"
+    }
+  },
+  {
+    "name": "Cronus Steel Detailing Pvt Ltd",
+    "website": "https://www.cronussteel.com/",
+    "headquarters": {
+      "city": "Austin",
+      "state": "Texas",
+      "country": "USA"
+    },
+    "locations": [
+      {
+        "city": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "country": "India",
+        "type": "office",
+        "tech_park": "Cyberpark Kozhikode",
+        "source": "https://www.cronussteel.com/contact"
+      }
+    ],
+    "category": [
+      "Construction",
+      "Engineering"
+    ],
+    "careers": "https://www.cronussteel.com/career",
+    "socials": {
+      "linkedin": "https://www.linkedin.com/company/cronus-steel-detailing/",
+      "x": "https://x.com/CronusSteel",
+      "facebook": "https://www.facebook.com/cronussteel",
+      "youtube": "https://www.youtube.com/channel/UCU-gL-7w2Iom_2vPBI3Df3A"
+    }
+  },
+  {
+    "name": "D4 Integrated Security Solution LLP",
+    "website": "https://www.dfoursec.com/",
+    "headquarters": {
+      "city": "Kozhikode",
+      "state": "Kerala",
+      "country": "India"
+    },
+    "locations": [
+      {
+        "city": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "country": "India",
+        "type": "headquarters",
+        "tech_park": "Cyberpark Kozhikode",
+        "source": "https://www.dfoursec.com/"
+      }
+    ],
+    "category": [
+      "IT Services"
+    ],
+    "careers": "https://www.dfoursec.com/career.php",
+    "socials": {
+      "linkedin": "https://www.linkedin.com/company/d4-integrated-security-solutions-llp/",
+      "instagram": "https://www.instagram.com/d4securitysolutions",
+      "youtube": "https://www.youtube.com/channel/UCaFgssXN1cENTtIY1FITxIA"
+    }
+  },
+  {
+    "name": "Dezen Consultants International Pvt Ltd",
+    "website": "http://www.dezen.in/",
+    "headquarters": {
+      "city": "Kozhikode",
+      "state": "Kerala",
+      "country": "India"
+    },
+    "locations": [
+      {
+        "city": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "country": "India",
+        "type": "headquarters",
+        "tech_park": "HILITE Business Park",
+        "source": "https://dezen.in/about-us/"
+      }
+    ],
+    "category": [
+      "Construction"
+    ],
+    "careers": "https://dezen.in/careers/",
+    "socials": {
+      "linkedin": "https://www.linkedin.com/company/dezen-consultants-international/"
+    }
+  },
+  {
+    "name": "Direct Axis Technology LLC",
+    "website": "https://directaxistech.com/",
+    "headquarters": {
+      "city": "Dubai",
+      "state": "Dubai",
+      "country": "UAE"
+    },
+    "locations": [
+      {
+        "city": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "country": "India",
+        "type": "office",
+        "tech_park": "UL CyberPark",
+        "source": "https://www.linkedin.com/company/direct-axis-technology/about"
+      }
+    ],
+    "category": [
+      "IT Services"
+    ],
+    "careers": "https://directaxistech.com/career/",
+    "socials": {
+      "linkedin": "https://www.linkedin.com/company/direct-axis-technology/",
+      "instagram": "https://www.instagram.com/directaxistech/",
+      "facebook": "https://www.facebook.com/DirectAxistech/",
+      "youtube": "https://www.youtube.com/@DirectAxisTechnology"
+    }
+  },
+  {
+    "name": "Doctosmart",
+    "website": "http://www.doctosmart.com/",
+    "headquarters": {
+      "city": "Kozhikode",
+      "state": "Kerala",
+      "country": "India"
+    },
+    "locations": [
+      {
+        "city": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "country": "India",
+        "type": "headquarters",
+        "tech_park": "Cyberpark Kozhikode",
+        "source": "http://www.doctosmart.com/contact-us.html"
+      },
+      {
+        "city": "Kochi",
+        "district": "Ernakulam",
+        "state": "Kerala",
+        "country": "India",
+        "type": "office",
+        "source": "http://www.doctosmart.com/contact-us.html"
+      }
+    ],
+    "category": [
+      "Healthcare",
+      "IT Services"
+    ],
+    "careers": "http://www.doctosmart.com/jobs.html",
+    "socials": {
+      "linkedin": "https://www.linkedin.com/company/doctosmart-enterprises-private-limited/",
+      "instagram": "https://www.instagram.com/doctosmart"
+    }
+  },
+  {
+    "name": "EQUAL ERP PRIVATE LIMITED",
+    "website": "https://www.equal.ae/",
+    "headquarters": {
+      "city": "Abu Dhabi",
+      "state": "Abu Dhabi",
+      "country": "UAE"
+    },
+    "locations": [
+      {
+        "city": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "country": "India",
+        "type": "office",
+        "tech_park": "UL Cyberpark",
+        "source": "https://www.equal.ae/contact-us"
+      }
+    ],
+    "category": [
+      "IT Services"
+    ],
+    "socials": {
+      "linkedin": "https://www.linkedin.com/company/equal-erp/",
+      "x": "https://x.com/EqualErp",
+      "instagram": "https://www.instagram.com/equal_erp/",
+      "facebook": "https://www.facebook.com/EQUAL.ERP/"
+    }
+  },
+  {
+    "name": "eSynergy Software Technologies Pvt Ltd",
+    "website": "https://www.esynergysoft.com/",
+    "headquarters": {
+      "city": "Kozhikode",
+      "state": "Kerala",
+      "country": "India"
+    },
+    "locations": [
+      {
+        "city": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "country": "India",
+        "type": "office",
+        "tech_park": "Cyberpark Kozhikode",
+        "source": "https://www.esynergysoft.com/contact.html"
+      },
+      {
+        "city": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "country": "India",
+        "type": "headquarters",
+        "source": "https://www.linkedin.com/company/esynergysoftwares/about/"
+      }
+    ],
+    "category": [
+      "IT Services"
+    ],
+    "careers": "https://www.esynergysoft.com/careers.html",
+    "socials": {
+      "linkedin": "https://www.linkedin.com/company/esynergysoftwares/",
+      "facebook": "https://www.facebook.com/esynergysoftwares/"
+    }
+  },
+  {
+    "name": "Eyme Technologies Private Ltd",
+    "website": "https://www.ey.com/en_in",
+    "headquarters": {
+      "city": "London",
+      "state": "England",
+      "country": "UK"
+    },
+    "locations": [
+      {
+        "city": "Trivandrum",
+        "district": "Thiruvananthapuram",
+        "state": "Kerala",
+        "country": "India",
+        "type": "office",
+        "tech_park": "Technopark I",
+        "source": "https://technopark.in/company-details/5689?company=EYME%20Technologies%20(P)%20Ltd"
+      },
+      {
+        "city": "Kochi",
+        "district": "Ernakulam",
+        "state": "Kerala",
+        "country": "India",
+        "type": "office",
+        "source": "https://www.ey.com/en_in/locations"
+      },
+      {
+        "city": "Trivandrum",
+        "district": "Thiruvananthapuram",
+        "state": "Kerala",
+        "country": "India",
+        "type": "office",
+        "tech_park": "Kinfra Film & Video Park",
+        "source": "https://www.ey.com/en_in/locations"
+      }
+    ],
+    "category": [
+      "IT Services"
+    ],
+    "careers": "https://www.ey.com/en_in/careers/job-search",
+    "socials": {
+      "linkedin": "https://www.linkedin.com/company/ernstandyoung/about/",
+      "facebook": "https://www.facebook.com/EYCareersIndia/",
+      "youtube": "https://www.youtube.com/channel/UC7yFTL5ES3DQtZV0uRKhdDQ"
+    }
+  },
+  {
+    "name": "FantaCode Private Limited",
+    "website": "https://www.fantacode.com/",
+    "headquarters": {
+      "city": "Kozhikode",
+      "state": "Kerala",
+      "country": "India"
+    },
+    "locations": [
+      {
+        "city": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "country": "India",
+        "type": "headquarters",
+        "tech_park": "Cyberpark Kozhikode",
+        "source": "https://www.fantacode.com/contact-us"
+      }
+    ],
+    "category": [
+      "IT Services",
+      "Software Development"
+    ],
+    "careers": "https://www.fantacode.com/career#job-openings",
+    "socials": {
+      "linkedin": "https://www.linkedin.com/company/fantacode",
+      "x": "https://x.com/fantacode",
+      "instagram": "https://www.instagram.com/fantacode/",
+      "facebook": "https://www.facebook.com/fantacode/?_rdr"
+    }
+  },
+  {
+    "name": "Freston Analytics",
+    "website": "http://www.frestonanalytics.com/",
+    "headquarters": {
+      "city": "IPSWICH",
+      "state": "London",
+      "country": "UK"
+    },
+    "locations": [
+      {
+        "city": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "country": "India",
+        "type": "office",
+        "tech_park": "Cyberpark Kozhikode",
+        "source": "https://www.linkedin.com/company/frestonanalytics/about/"
+      }
+    ],
+    "category": [
+      "IT Services"
+    ],
+    "socials": {
+      "linkedin": "https://www.linkedin.com/company/frestonanalytics"
+    }
+  },
+  {
+    "name": "Getlead Analytics Pvt Ltd",
+    "website": "https://getleadcrm.com/",
+    "headquarters": {
+      "city": "Kozhikode",
+      "state": "Kerala",
+      "country": "India"
+    },
+    "locations": [
+      {
+        "city": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "country": "India",
+        "type": "headquarters",
+        "tech_park": "Cyberpark Kozhikode",
+        "source": "https://getleadcrm.com/contact-us"
+      }
+    ],
+    "category": [
+      "IT Services"
+    ],
+    "careers": "https://getleadcrm.com/careers",
+    "socials": {
+      "linkedin": "https://www.linkedin.com/company/getleadconnect/",
+      "facebook": "https://www.facebook.com/getleadconnect",
+      "youtube": "https://www.youtube.com/channel/UCY7DNqAFvIKvvDn0agBFDGQ"
+    }
+  },
+  {
+    "name": "GJ Global IT Ventures Pvt Ltd",
+    "website": "https://www.gjglobalsoft.com/",
+    "headquarters": {
+      "city": "Kozhikode",
+      "state": "Kerala",
+      "country": "India"
+    },
+    "locations": [
+      {
+        "city": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "country": "India",
+        "type": "headquarters",
+        "tech_park": "Cyberpark Kozhikode",
+        "source": "https://www.gjglobalsoft.com/contact-us"
+      }
+    ],
+    "category": [
+      "IT Services"
+    ],
+    "careers": "https://www.gjglobalsoft.com/career",
+    "socials": {
+      "linkedin": "https://www.linkedin.com/company/gj-global/",
+      "instagram": "https://www.instagram.com/gjglobalsoft",
+      "youtube": "https://www.youtube.com/@GJGlobal-g26"
+    }
+  },
+  {
+    "name": "Gritstone Technologies",
+    "website": "https://gritstonetech.com/",
+    "headquarters": {
+      "city": "Exton",
+      "state": "Pennsylvania",
+      "country": "USA"
+    },
+    "locations": [
+      {
+        "city": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "country": "India",
+        "type": "office",
+        "tech_park": "UL CyberPark",
+        "source": "https://www.gritstonetech.com/location.html"
+      },
+      {
+        "city": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "country": "India",
+        "type": "office",
+        "tech_park": "CyberPark Kozhikode",
+        "source": "https://www.gritstonetech.com/location.html"
+      },
+      {
+        "city": "Trivandrum",
+        "district": "Thiruvananthapuram",
+        "state": "Kerala",
+        "country": "India",
+        "type": "office",
+        "tech_park": "Technopark Phase IV",
+        "source": "https://www.gritstonetech.com/location.html"
+      },
+      {
+        "city": "Kochi",
+        "district": "Ernakulam",
+        "state": "Kerala",
+        "country": "India",
+        "type": "office",
+        "tech_park": "Infopark Phase II",
+        "source": "https://www.gritstonetech.com/location.html"
+      }
+    ],
+    "category": [
+      "IT Services"
+    ],
+    "careers": "https://gritstonetech.repetor.com/career",
+    "socials": {
+      "linkedin": "https://www.linkedin.com/company/gritstone-technologies/",
+      "x": "https://x.com/gritstone_tech",
+      "instagram": "http://instagram.com/gritstonetechnologies/",
+      "facebook": "https://www.facebook.com/gritstonetechnologies",
+      "youtube": "https://www.youtube.com/channel/UCi8Dyd2dyPKD3aqq70KSRww"
+    }
+  },
+  {
+    "name": "Hexeam Software Solutions",
+    "website": "https://www.hexeam.com/",
+    "headquarters": {
+      "city": "Kozhikode",
+      "state": "Kerala",
+      "country": "India"
+    },
+    "locations": [
+      {
+        "city": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "country": "India",
+        "type": "office",
+        "tech_park": "UL CyberPark",
+        "source": "https://www.linkedin.com/company/hexeam-software-solutions/about/"
+      },
+      {
+        "city": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "country": "India",
+        "type": "office",
+        "tech_park": "Cyberpark Kozhikode",
+        "source": "https://www.linkedin.com/company/hexeam-software-solutions/about/"
+      }
+    ],
+    "category": [
+      "Software Development",
+      "IT Services"
+    ],
+    "careers": "https://www.hexeam.com/career/",
+    "socials": {
+      "linkedin": "https://www.linkedin.com/company/hexeam-software-solutions",
+      "x": "https://x.com/hexeamsolutions",
+      "instagram": "https://www.instagram.com/hexeamsolutions/",
+      "facebook": "https://www.facebook.com/hexeamsolutions"
+    }
+  },
+  {
+    "name": "HyperBlox Inc",
+    "website": "https://hyperblox.io/",
+    "headquarters": {
+      "city": "Nashua",
+      "state": "New Hampshire",
+      "country": "USA"
+    },
+    "locations": [
+      {
+        "city": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "country": "India",
+        "type": "office",
+        "tech_park": "UL CyberPark",
+        "source": "https://www.linkedin.com/company/hyperblox-inc/"
+      }
+    ],
+    "category": [
+      "IT Serviecs"
+    ],
+    "careers": "https://hyperblox.io/company/careers/",
+    "socials": {
+      "linkedin": "https://www.linkedin.com/company/hyperblox-inc/"
+    }
+  },
+  {
+    "name": "IBS Software",
+    "website": "https://www.ibsplc.com/",
+    "headquarters": {
+      "city": "Trivandrum",
+      "state": "Kerala",
+      "country": "India"
+    },
+    "locations": [
+      {
+        "city": "Trivandrum",
+        "district": "Thiruvananthapuram",
+        "state": "Kerala",
+        "country": "India",
+        "type": "headquarters",
+        "tech_park": "Technopark I",
+        "source": "https://www.ibsplc.com/about/locations"
+      },
+      {
+        "city": "Kochi",
+        "district": "Ernakulam",
+        "state": "Kerala",
+        "country": "India",
+        "type": "office",
+        "tech_park": "Infopark Phase I",
+        "source": "https://www.ibsplc.com/about/locations"
+      },
+      {
+        "city": "Kochi",
+        "district": "Ernakulam",
+        "state": "Kerala",
+        "country": "India",
+        "type": "office",
+        "tech_park": "SmartCity Cochin",
+        "source": "https://www.ibsplc.com/about/locations"
+      },
+      {
+        "city": "Trivandrum",
+        "district": "Thiruvananthapuram",
+        "state": "Kerala",
+        "country": "India",
+        "type": "office",
+        "tech_park": "Technopark Phase I",
+        "source": "https://www.ibsplc.com/about/locations"
+      },
+      {
+        "city": "Trivandrum",
+        "district": "Thiruvananthapuram",
+        "state": "Kerala",
+        "country": "India",
+        "type": "office",
+        "tech_park": "Technopark Phase I",
+        "source": "https://www.ibsplc.com/about/locations"
+      }
+    ],
+    "category": [
+      "IT Services",
+      "Software Development"
+    ],
+    "careers": "https://fa-etbm-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/",
+    "socials": {
+      "linkedin": "https://www.linkedin.com/company/ibssoftware/",
+      "instagram": "https://www.instagram.com/lifeatibssoftware/",
+      "facebook": "https://www.facebook.com/ibssoftware",
+      "youtube": "https://www.youtube.com/ibsplccorporate"
+    }
+  },
+  {
+    "name": "Iluzia Lab LLP",
+    "website": "https://iluzialabs.com/",
+    "headquarters": {
+      "city": "Kozhikode",
+      "state": "Kerala",
+      "country": "India"
+    },
+    "locations": [
+      {
+        "city": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "country": "India",
+        "type": "headquarters",
+        "tech_park": "Cyberpark Kozhikode",
+        "source": "https://iluzialabs.com/top-virtual-labs-in-india/"
+      }
+    ],
+    "category": [
+      "IT Services"
+    ],
+    "careers": "https://iluzialabs.com/careers/",
+    "socials": {
+      "linkedin": "https://www.linkedin.com/company/iluzialab/",
+      "instagram": "https://www.instagram.com/iluzialab/",
+      "facebook": "https://www.facebook.com/iluzialabs/",
+      "youtube": "https://www.youtube.com/channel/UCnTliDX2GaASeREzo2e3YXA"
+    }
+  },
+  {
+    "name": "Infinite Open Source Solutions LLP",
+    "website": "https://ioss.co/",
+    "headquarters": {
+      "city": "Kozhikode",
+      "state": "Kerala",
+      "country": "India"
+    },
+    "locations": [
+      {
+        "city": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "country": "India",
+        "type": "headquarters",
+        "tech_park": "Cyberpark Kozhikode",
+        "source": "https://ioss.co/contact-us"
+      }
+    ],
+    "category": [
+      "IT Services"
+    ],
+    "careers": "https://ioss.co/careers",
+    "socials": {
+      "linkedin": "https://www.linkedin.com/company/infinite-open-source-solutions/",
+      "instagram": "https://www.instagram.com/infinite_open_source_solutions/",
+      "facebook": "https://www.facebook.com/infiniteopensourcesolutions/"
+    }
+  },
+  {
+    "name": "IOCOD Infotech",
+    "website": "https://iocod.com/",
+    "headquarters": {
+      "city": "New York",
+      "state": "New York",
+      "country": "USA"
+    },
+    "locations": [
+      {
+        "city": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "country": "India",
+        "type": "office",
+        "tech_park": "Cyberpark Kozhikode",
+        "source": "https://iocod.com/"
+      }
+    ],
+    "category": [
+      "IT Services",
+      "FinTech"
+    ],
+    "careers": "https://iocod.com/careers",
+    "socials": {
+      "linkedin": "https://www.linkedin.com/company/iocodinfotech/",
+      "x": "https://x.com/iocodinfotech",
+      "instagram": "https://www.instagram.com/iocod_infotech/",
+      "facebook": "https://www.facebook.com/iocodinfotech"
+    }
+  },
+  {
+    "name": "ioNob Innovations LLP",
+    "website": "https://ionob.com/",
+    "locations": [
+      {
+        "city": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "country": "India",
+        "type": "office",
+        "tech_park": "Cyberpark Kozhikode",
+        "source": "https://ionob.com/"
+      }
+    ],
+    "category": [
+      "IT Services"
+    ],
+    "careers": "https://ionob.com/career/",
+    "socials": {
+      "linkedin": "https://www.linkedin.com/company/ionob/",
+      "facebook": "https://www.facebook.com/ionobtechnologies"
+    }
+  },
+  {
+    "name": "IPIX Technologies",
+    "website": "https://www.ipixtechnologies.com/",
+    "headquarters": {
+      "city": "Kozhikode",
+      "state": "Kerala",
+      "country": "India"
+    },
+    "locations": [
+      {
+        "city": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "country": "India",
+        "type": "headquarters",
+        "tech_park": "Cyberpark Kozhikode",
+        "source": "https://www.ipixtechnologies.com/"
+      }
+    ],
+    "category": [
+      "IT Sevices"
+    ],
+    "careers": "https://www.ipixtechnologies.com/careers",
+    "socials": {
+      "linkedin": "https://www.linkedin.com/company/ipixtech/",
+      "x": "https://x.com/ipixtech",
+      "behance": "https://www.behance.net/ipixtechnologies",
+      "instagram": "https://www.instagram.com/ipixtech",
+      "facebook": "https://www.facebook.com/ipixtech",
+      "youtube": "https://www.youtube.com/@ipixtechnologies2164"
+    }
+  },
+  {
+    "name": "John & Smith Solutions Pvt Ltd",
+    "website": "https://johnandsmithglobal.com/",
+    "headquarters": {
+      "city": "Kozhikode",
+      "state": "Kerala",
+      "country": "India"
+    },
+    "locations": [
+      {
+        "city": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "country": "India",
+        "type": "headquarters",
+        "tech_park": "Cyberpark Kozhikode",
+        "source": "https://www.linkedin.com/company/johnandsmith/about/"
+      }
+    ],
+    "category": [
+      "IT Services"
+    ],
+    "careers": "https://johnandsmithglobal.com/careers",
+    "socials": {
+      "linkedin": "https://www.linkedin.com/company/johnandsmith/",
+      "x": "https://x.com/johnandsmithuk",
+      "instagram": "https://www.instagram.com/johnandsmithglobal/",
+      "facebook": "https://www.facebook.com/johnandsmith.co.uk"
+    }
+  },
+  {
+    "name": "Keype Technologies",
+    "website": "https://www.keype.com/",
+    "locations": [
+      {
+        "city": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "country": "India",
+        "type": "office",
+        "tech_park": "Cyberpark Kozhikode",
+        "source": "https://cyberparks.in/companies-at-park/"
+      }
+    ],
+    "category": [
+      "IT Services"
+    ],
+    "socials": {
+      "linkedin": "https://www.linkedin.com/company/keype/",
+      "x": "https://x.com/keype",
+      "facebook": "https://www.facebook.com/keype.systems"
+    }
+  },
+  {
+    "name": "LeEYET Techni Hub LLP",
+    "website": "https://leeyet.com/",
+    "headquarters": {
+      "city": "Kozhikode",
+      "state": "Kerala",
+      "country": "India"
+    },
+    "locations": [
+      {
+        "city": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "country": "India",
+        "type": "headquarters",
+        "tech_park": "Cyberpark",
+        "source": "https://leeyet.com/#contactUs"
+      }
+    ],
+    "category": [
+      "IT Services"
+    ],
+    "careers": "https://leeyet.com/careers",
+    "socials": {
+      "linkedin": "https://www.linkedin.com/company/leeye-t-techno-hub-llp/",
+      "x": "https://x.com/LEEYE_T",
+      "instagram": "https://www.instagram.com/leeyet1/",
+      "facebook": "https://www.facebook.com/LeEYETtechnohub/"
+    }
+  },
+  {
+    "name": "Lenok Solutions",
+    "website": "https://lenoksolutions.com/",
+    "headquarters": {
+      "city": "Kozhikode",
+      "state": "Kerala",
+      "country": "India"
+    },
+    "locations": [
+      {
+        "city": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "country": "India",
+        "type": "headquarters",
+        "tech_park": "UL CyberPark",
+        "source": "https://lenoksolutions.com/"
+      }
+    ],
+    "category": [
+      "IT Services",
+      "Software Development",
+      "Aviation"
+    ],
+    "careers": "https://lenoksolutions.com/career/",
+    "socials": {
+      "linkedin": "https://www.linkedin.com/company/lenok-solution/"
+    }
+  },
+  {
+    "name": "Lilac Infotech",
+    "website": "https://lilacinfotech.com/",
+    "headquarters": {
+      "city": "Kozhikode",
+      "state": "Kerala",
+      "country": "India"
+    },
+    "locations": [
+      {
+        "city": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "country": "India",
+        "type": "headquarters",
+        "tech_park": "Cyberpark Kozhikode",
+        "source": "https://lilacinfotech.com/contact-us"
+      }
+    ],
+    "category": [
+      "IT Services"
+    ],
+    "careers": "https://lilacinfotech.com/careers",
+    "socials": {
+      "linkedin": "https://linkedin.com/company/lilac-infotech-pvt-ltd/",
+      "x": "https://x.com/LilacInfotech",
+      "behance": "https://www.behance.net/lilac-infotech",
+      "instagram": "https://www.instagram.com/lilacinfotech/",
+      "facebook": "https://www.facebook.com/lilacinfotech/"
+    }
+  },
+  {
+    "name": "Limenzy Technologies Pvt Ltd",
+    "website": "https://limenzy.com/",
+    "headquarters": {
+      "city": "Kozhikode",
+      "state": "Kerala",
+      "country": "India"
+    },
+    "locations": [
+      {
+        "city": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "country": "India",
+        "type": "headquarters",
+        "tech_park": "Cyberpark Kozhikode",
+        "source": "https://limenzy.com/"
+      }
+    ],
+    "category": [
+      "IT Services"
+    ],
+    "careers": "https://limenzy.com/careers",
+    "socials": {
+      "linkedin": "https://www.linkedin.com/company/limenzy-technologies",
+      "x": "https://x.com/limenzy1",
+      "instagram": "https://www.instagram.com/limenzy/",
+      "facebook": "https://www.facebook.com/limenzy/"
+    }
+  },
+  {
+    "name": "Lithos Technosoft Pvt Ltd",
+    "website": "https://www.lithostechnosoft.com/",
+    "headquarters": {
+      "city": "Kozhikode",
+      "state": "Kerala",
+      "country": "India"
+    },
+    "locations": [
+      {
+        "city": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "country": "India",
+        "type": "office",
+        "tech_park": "Cyberpark Kozhikode",
+        "source": "https://www.lithostechnosoft.com/contact"
+      }
+    ],
+    "category": [
+      "IT Services"
+    ],
+    "careers": "https://www.lithostechnosoft.com/careers",
+    "socials": {
+      "instagram": "https://www.instagram.com/lithostechnosoft/",
+      "youtube": "https://www.youtube.com/@LithosPOS"
+    }
+  },
+  {
+    "name": "Logiology Solutions",
+    "website": "https://logiology.com/",
+    "headquarters": {
+      "city": "Kozhikode",
+      "state": "Kerala",
+      "country": "India"
+    },
+    "locations": [
+      {
+        "city": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "country": "India",
+        "type": "headquarters",
+        "tech_park": "Cyberpark Kozhikode",
+        "source": "https://logiology.com/"
+      },
+      {
+        "city": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "country": "India",
+        "type": "office",
+        "tech_park": "HILITE Business Park",
+        "source": "https://logiology.com/"
+      }
+    ],
+    "category": [
+      "IT Services"
+    ],
+    "careers": "https://logiology.com/career",
+    "socials": {
+      "linkedin": "https://www.linkedin.com/company/logiologysolutions/",
+      "instagram": "https://www.instagram.com/logiology",
+      "facebook": "https://www.facebook.com/logiology/",
+      "youtube": "https://www.youtube.com/channel/UC63W3BuZ-3U1YLfnjgf7lOg"
+    }
+  },
+  {
+    "name": "M2H Infotech LLP",
+    "website": "https://m2hinfotech.com/",
+    "headquarters": {
+      "city": "Kozhikode",
+      "state": "Kerala",
+      "country": "India"
+    },
+    "locations": [
+      {
+        "city": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "country": "India",
+        "type": "headquarters",
+        "tech_park": "Cyberpark Kozhikode",
+        "source": "https://m2hinfotech.com/contact"
+      }
+    ],
+    "category": [
+      "IT Services"
+    ],
+    "socials": {
+      "linkedin": "https://www.linkedin.com/company/m2hinfotechllp/",
+      "instagram": "https://www.instagram.com/m2hinfotech",
+      "facebook": "https://www.facebook.com/profile.php?id=61586500712791"
+    }
+  },
+  {
+    "name": "Mechanfo Intellect",
+    "website": "https://mechanfo.com/",
+    "headquarters": {
+      "city": "Kozhikode",
+      "state": "Kerala",
+      "country": "India"
+    },
+    "locations": [
+      {
+        "city": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "country": "India",
+        "type": "headquarters",
+        "tech_park": "Cyberpark Kozhikode",
+        "source": "https://www.linkedin.com/company/mechanfointellect/about/"
+      }
+    ],
+    "category": [
+      "IT Services"
+    ],
+    "socials": {
+      "linkedin": "https://www.linkedin.com/company/mechanfointellect/",
+      "x": "https://x.com/mechanfo",
+      "instagram": "https://www.instagram.com/mechanfo"
+    }
+  },
+  {
+    "name": "MedAura Infotech Pvt Ltd",
+    "website": "https://medaura.io/",
+    "headquarters": {
+      "city": "Kozhikode",
+      "state": "Kerala",
+      "country": "India"
+    },
+    "locations": [
+      {
+        "city": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "country": "India",
+        "type": "headquarters",
+        "tech_park": "Cyberpark Kozhikode",
+        "source": "https://medaura.io"
+      }
+    ],
+    "category": [
+      "Healthcare",
+      "IT Services"
+    ],
+    "careers": "https://medaura.io/careers",
+    "socials": {
+      "linkedin": "https://www.linkedin.com/company/medaura-erp/",
+      "instagram": "https://www.instagram.com/medaura.erp",
+      "facebook": "https://www.facebook.com/medauraerp"
+    }
+  },
+  {
+    "name": "Mentor Performance Rating Pvt Ltd",
+    "website": "https://mentorperformance.com/",
+    "headquarters": {
+      "city": "Kozhikode",
+      "state": "Kerala",
+      "country": "India"
+    },
+    "locations": [
+      {
+        "city": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "country": "India",
+        "type": "headquarters",
+        "tech_park": "Cyberpark Kozhikode",
+        "source": "https://mentorperformance.com/contact-us/"
+      }
+    ],
+    "category": [
+      "IT Services"
+    ],
+    "socials": {
+      "linkedin": "https://www.linkedin.com/company/mentor-performance-rating-private-ltd/",
+      "instagram": "https://www.instagram.com/icresp_erp/",
+      "facebook": "https://www.facebook.com/mentorperformance"
+    }
+  },
+  {
+    "name": "Meridian Solutions Inc",
+    "website": "http://www.meridian.net.in/",
+    "locations": [
+      {
+        "city": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "country": "India",
+        "type": "office",
+        "source": "https://www.meridian.net.in/contact/"
+      },
+      {
+        "city": "Ernakulam",
+        "district": "Ernakulam",
+        "state": "Kerala",
+        "country": "India",
+        "type": "office",
+        "source": "https://www.meridian.net.in/contact/"
+      },
+      {
+        "city": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "country": "India",
+        "type": "office",
+        "tech_park": "UL CyberPark",
+        "source": "https://www.meridian.net.in/contact/"
+      },
+      {
+        "city": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "country": "India",
+        "type": "office",
+        "tech_park": "HILITE Business Park",
+        "source": "https://www.meridian.net.in/contact/"
+      }
+    ],
+    "category": [
+      "IT Services"
+    ],
+    "careers": "https://www.meridian.net.in/career/",
+    "socials": {
+      "linkedin": "https://www.linkedin.com/company/meridiansolutions/",
+      "x": "https://x.com/meridianinc",
+      "instagram": "https://www.instagram.com/meridiansolutionsinc",
+      "facebook": "https://www.facebook.com/MeridianITSolutions"
+    }
+  },
+  {
+    "name": "Midnay Tech Pvt Ltd",
+    "website": "https://midnay.com/",
+    "headquarters": {
+      "city": "Kozhikode",
+      "state": "Kerala",
+      "country": "India"
+    },
+    "locations": [
+      {
+        "city": "Kakkanchery",
+        "district": "Malappuram",
+        "state": "Kerala",
+        "country": "India",
+        "type": "office",
+        "tech_park": "Kinfra Techno Industrial Park",
+        "source": "https://midnay.com"
+      },
+      {
+        "city": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "country": "India",
+        "type": "office",
+        "tech_park": "Cyberpark Kozhikode",
+        "source": "https://www.linkedin.com/company/midnay/about/"
+      }
+    ],
+    "category": [
+      "IT Services"
+    ],
+    "careers": "https://midnay.com/hiring/",
+    "socials": {
+      "linkedin": "https://www.linkedin.com/company/midnay/",
+      "x": "https://x.com/midnay_hq",
+      "instagram": "https://www.instagram.com/midnay_hq/",
+      "facebook": "https://www.facebook.com/midnayhq"
+    }
+  },
+  {
+    "name": "Mojgenie IT Solutions Pvt Ltd",
+    "website": "https://mojgenie.com/",
+    "headquarters": {
+      "city": "Kozhikode",
+      "state": "Kerala",
+      "country": "India"
+    },
+    "locations": [
+      {
+        "city": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "country": "India",
+        "type": "headquarters",
+        "tech_park": "Cyberpark Kozhikode",
+        "source": "https://mojgenie.com/contact"
+      }
+    ],
+    "category": [
+      "IT Services"
+    ],
+    "careers": "https://mojgenie.com/career",
+    "socials": {
+      "linkedin": "https://www.linkedin.com/company/mojgenieitsolutions/",
+      "instagram": "https://www.instagram.com/mojgenieitsolutions",
+      "facebook": "https://www.facebook.com/mojgenieitsolutions"
+    }
+  },
+  {
+    "name": "Mozilor",
+    "website": "https://www.mozilor.com/",
+    "headquarters": {
+      "city": "Milton Keynes",
+      "state": "England",
+      "country": "England"
+    },
+    "locations": [
+      {
+        "city": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "country": "India",
+        "type": "office",
+        "tech_park": "UL CyberPark",
+        "source": "https://www.mozilor.com/contact-us/"
+      },
+      {
+        "city": "Kochi",
+        "district": "Ernakulam",
+        "state": "Kerala",
+        "country": "India",
+        "type": "office",
+        "tech_park": "InfoPark Phase 2",
+        "source": "https://www.mozilor.com/contact-us/"
+      }
+    ],
+    "category": [
+      "IT Services"
+    ],
+    "careers": "https://www.mozilor.com/careers/",
+    "socials": {
+      "linkedin": "https://www.linkedin.com/company/mozilor/",
+      "x": "https://x.com/mozilor",
+      "instagram": "https://www.instagram.com/mozilorofficial/",
+      "facebook": "https://www.facebook.com/mozilor"
+    }
+  },
+  {
+    "name": "MYM Infotech LLP",
+    "website": "https://myminfotech.com/",
+    "headquarters": {
+      "city": "Kozhikode",
+      "state": "Kerala",
+      "country": "India"
+    },
+    "locations": [
+      {
+        "city": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "country": "India",
+        "type": "headquarters",
+        "tech_park": "Cyberpark Kozhikode",
+        "source": "https://myminfotech.com/contact"
+      }
+    ],
+    "category": [
+      "IT Services"
+    ],
+    "careers": "https://myminfotech.com/careers",
+    "socials": {
+      "linkedin": "https://www.linkedin.com/company/mym-infotech/"
+    }
+  },
+  {
+    "name": "Nestager Technologies Pvt Ltd",
+    "website": "https://www.netstager.com/",
+    "headquarters": {
+      "city": "Kozhikode",
+      "state": "Kerala",
+      "country": "India"
+    },
+    "locations": [
+      {
+        "city": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "country": "India",
+        "type": "headquarters",
+        "tech_park": "UL CyberPark",
+        "source": "https://www.netstager.com/contact-us/"
+      }
+    ],
+    "category": [
+      "IT Services"
+    ],
+    "careers": "https://www.netstager.com/careers/",
+    "socials": {
+      "linkedin": "https://www.linkedin.com/company/netstager/",
+      "x": "https://x.com/Netstager",
+      "instagram": "https://www.instagram.com/netstagertechnologies/",
+      "facebook": "https://www.facebook.com/NetStager/",
+      "youtube": "https://www.youtube.com/user/Netstager"
+    }
+  },
+  {
+    "name": "North Metrix",
+    "website": "https://www.northmetrix.com",
+    "headquarters": {
+      "city": "Kozhikode",
+      "state": "Kerala",
+      "country": "India"
+    },
+    "locations": [
+      {
+        "city": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "country": "India",
+        "type": "headquarters",
+        "tech_park": "Cyberpark Kozhikode",
+        "source": "https://www.linkedin.com/company/north-metrix/about/"
+      }
+    ],
+    "category": [
+      "IT Services"
+    ],
+    "socials": {
+      "linkedin": "https://www.linkedin.com/company/north-metrix/"
+    }
+  },
+  {
+    "name": "Nucore",
+    "website": "https://www.nucore.in/",
+    "headquarters": {
+      "city": "Kozhikode",
+      "state": "Kerala",
+      "country": "India"
+    },
+    "locations": [
+      {
+        "city": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "country": "India",
+        "type": "headquarters",
+        "tech_park": "UL CyberPark",
+        "source": "https://www.nucore.in/"
+      }
+    ],
+    "category": [
+      "IT Services"
+    ],
+    "careers": "https://www.nucore.in/vacancies/",
+    "socials": {
+      "linkedin": "https://www.linkedin.com/company/nucoresoftware/",
+      "x": "https://x.com/nucoreindia",
+      "facebook": "https://www.facebook.com/NucoreSoftwareSolutions"
+    }
+  },
+  {
+    "name": "Odox SoftHub LLP",
+    "website": "https://odoxsofthub.com/",
+    "headquarters": {
+      "city": "Kozhikode",
+      "state": "Kerala",
+      "country": "India"
+    },
+    "locations": [
+      {
+        "city": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "country": "India",
+        "type": "headquarters",
+        "tech_park": "Cyberpark Kozhikode",
+        "source": "https://odoxsofthub.com/"
+      }
+    ],
+    "category": [
+      "IT Services"
+    ],
+    "socials": {
+      "linkedin": "https://www.linkedin.com/company/odoo-erp-implementation-experts-odox-softhub",
+      "x": "https://x.com/Odoxsofthub",
+      "instagram": "https://www.instagram.com/odox_softhub",
+      "facebook": "https://www.facebook.com/odoxsofthubfb",
+      "youtube": "https://www.youtube.com/@odoxsofthubllp"
+    }
+  },
+  {
+    "name": "Ontash India Technoologies Pvt Ltd",
+    "website": "https://ontash.net/in/index",
+    "headquarters": {
+      "city": "Rochelle Park",
+      "state": "New Jersey",
+      "country": "USA"
+    },
+    "locations": [
+      {
+        "city": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "country": "India",
+        "type": "office",
+        "tech_park": "Kozhikode",
+        "source": "https://ontash.net/in/contact"
+      }
+    ],
+    "category": [
+      "IT Services"
+    ],
+    "careers": "https://ontash.net/jobs",
+    "socials": {
+      "linkedin": "https://www.linkedin.com/company/ontash/",
+      "x": "https://x.com/OntashInc",
+      "facebook": "https://www.facebook.com/ontashsystems"
+    }
+  },
+  {
+    "name": "Oracle India",
+    "website": "https://www.oracle.com/in/",
+    "headquarters": {
+      "city": "Austin",
+      "state": "Texas",
+      "country": "India"
+    },
+    "locations": [
+      {
+        "city": "Trivandrum",
+        "district": "Thiruvananthapuram",
+        "state": "Kerala",
+        "country": "India",
+        "type": "office",
+        "tech_park": "Technopark Phase I",
+        "source": "https://technopark.in/company-details/5694?company=Oracle%20India"
+      }
+    ],
+    "category": [
+      "IT Services"
+    ],
+    "careers": "https://careers.oracle.com/en/sites/jobsearch/jobs?location=India&locationId=300000000106947",
+    "socials": {
+      "linkedin": "https://www.linkedin.com/company/oracle/",
+      "x": "https://x.com/oracle",
+      "facebook": "https://www.facebook.com/Oracle/",
+      "youtube": "https://www.youtube.com/oracle"
+    }
+  },
+  {
+    "name": "PFactorial Technologies Pvt Ltd",
+    "website": "https://pfactorial.ai/",
+    "headquarters": {
+      "city": "Kozhikode",
+      "state": "Kerala",
+      "country": "India"
+    },
+    "locations": [
+      {
+        "city": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "country": "India",
+        "type": "headquarters",
+        "tech_park": "Cyberpark Kozhikode",
+        "source": "https://www.linkedin.com/company/pfactorial-technologies-pvt-ltd/about"
+      }
+    ],
+    "category": [
+      "IT Services"
+    ],
+    "careers": "https://pfactorial.ai/career",
+    "socials": {
+      "linkedin": "https://www.linkedin.com/company/pfactorial-technologies-pvt-ltd/",
+      "instagram": "https://www.instagram.com/pfactorial_technologies/"
+    }
+  },
+  {
+    "name": "Pixbit Solutions LLP",
+    "website": "https://pixbitsolutions.com/",
+    "headquarters": {
+      "city": "Dubai",
+      "state": "Dubai",
+      "country": "UAE"
+    },
+    "locations": [
+      {
+        "city": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "country": "India",
+        "type": "office",
+        "tech_park": "Cyberpark Kozhikode",
+        "source": "https://pixbitsolutions.com/about-us#locations"
+      }
+    ],
+    "category": [
+      "IT Services",
+      "Software Development"
+    ],
+    "socials": {
+      "linkedin": "https://www.linkedin.com/company/pixbit-solutions/",
+      "instagram": "https://www.instagram.com/pixbitsolutions",
+      "facebook": "https://www.facebook.com/pixbitsolution"
+    }
+  },
+  {
+    "name": "PlaySpots",
+    "website": "https://www.playspots.in",
+    "headquarters": {
+      "city": "Kozhikode",
+      "state": "Kerala",
+      "country": "India"
+    },
+    "locations": [
+      {
+        "city": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "country": "India",
+        "type": "headquarters",
+        "tech_park": "UL Cyberpark",
+        "source": "https://www.playspots.in"
+      }
+    ],
+    "category": [
+      "Sports",
+      "Product Company"
+    ],
+    "careers": "https://www.playspots.in/careers/",
+    "socials": {
+      "linkedin": "https://www.linkedin.com/company/playspotsapp/",
+      "x": "https://x.com/playspotsapp",
+      "instagram": "https://www.instagram.com/playspotsapp/",
+      "facebook": "https://www.facebook.com/playSpotsApp",
+      "youtube": "https://www.youtube.com/@playspotsapp1733"
+    }
+  },
+  {
+    "name": "Proaims IoT Solutions LLP",
+    "website": "https://proaims.com/",
+    "headquarters": {
+      "city": "Kozhikode",
+      "state": "Kerala",
+      "country": "India"
+    },
+    "locations": [
+      {
+        "city": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "country": "India",
+        "type": "headquarters",
+        "tech_park": "UL CyberPark",
+        "source": "https://proaims.com/career"
+      }
+    ],
+    "category": [
+      "IT Services"
+    ],
+    "careers": "https://proaims.com/career",
+    "socials": {
+      "linkedin": "https://www.linkedin.com/company/proaimsiot/",
+      "instagram": "https://www.instagram.com/proaims/"
+    }
+  },
+  {
+    "name": "Protected Harbor",
+    "website": "https://protectedharbor.com/",
+    "headquarters": {
+      "city": "New York",
+      "state": "New York",
+      "country": "USA"
+    },
+    "locations": [
+      {
+        "city": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "country": "India",
+        "type": "office",
+        "tech_park": "Cyberpark Kozhikode",
+        "source": "https://cyberparks.in/companies-at-park/"
+      }
+    ],
+    "category": [
+      "Network Security",
+      "IT Services"
+    ],
+    "socials": {
+      "linkedin": "https://www.linkedin.com/company/protectedharbor/",
+      "x": "https://x.com/protectedharbor",
+      "instagram": "https://www.instagram.com/protectedharbor",
+      "facebook": "https://www.facebook.com/protectedharbor"
+    }
+  },
+  {
+    "name": "QBurst",
+    "website": "https://www.qburst.com",
+    "headquarters": {
+      "city": "Chantilly",
+      "state": "Virginia",
+      "country": "USA"
+    },
+    "locations": [
+      {
+        "city": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "country": "India",
+        "type": "office",
+        "tech_park": "UL CyberPark",
+        "source": "https://www.qburst.com/en-in/company/contact/"
+      },
+      {
+        "city": "Kochi",
+        "district": "Ernakulam",
+        "state": "Kerala",
+        "country": "India",
+        "type": "office",
+        "tech_park": "Lulu Cyber Tower",
+        "source": "https://www.qburst.com/en-in/company/contact/"
+      },
+      {
+        "city": "Koratty",
+        "district": "Thrissur",
+        "state": "Kerala",
+        "country": "India",
+        "type": "office",
+        "tech_park": "Infopark Thrissur",
+        "source": "https://www.qburst.com/en-in/company/contact/"
+      },
+      {
+        "city": "Trivandrum",
+        "district": "Thiruvananthapuram",
+        "state": "Kerala",
+        "country": "India",
+        "type": "office",
+        "tech_park": "Technopark Phase I",
+        "source": "https://www.qburst.com/en-in/company/contact/"
+      },
+      {
+        "city": "Trivandrum",
+        "district": "Thiruvananthapuram",
+        "state": "Kerala",
+        "country": "India",
+        "type": "office",
+        "source": "https://www.qburst.com/en-in/company/contact/"
+      },
+      {
+        "city": "Trivandrum",
+        "district": "Thiruvananthapuram",
+        "state": "Kerala",
+        "country": "India",
+        "type": "office",
+        "tech_park": "Technopark Phase III",
+        "source": "https://www.qburst.com/en-in/company/contact/"
+      },
+      {
+        "city": "Kochi",
+        "district": "Ernakulam",
+        "state": "Kerala",
+        "country": "India",
+        "type": "office",
+        "tech_park": "Infopark Phase I",
+        "source": "https://www.qburst.com/en-in/company/contact/"
+      }
+    ],
+    "category": [
+      "IT Services"
+    ],
+    "careers": "https://www.qburst.com/en-in/company/career/openings/",
+    "socials": {
+      "linkedin": "https://www.linkedin.com/company/qburst/",
+      "x": "https://x.com/QBurst",
+      "instagram": "https://www.instagram.com/qburstlife",
+      "facebook": "https://www.facebook.com/QBurst",
+      "youtube": "https://www.youtube.com/@qburst"
+    }
+  },
+  {
+    "name": "Quest Global",
+    "website": "https://www.questglobal.com/",
+    "headquarters": {
+      "city": "Banglore",
+      "state": "Karnataka",
+      "country": "India"
+    },
+    "locations": [
+      {
+        "city": "Kochi",
+        "district": "Ernakulam",
+        "state": "Kerala",
+        "country": "India",
+        "type": "office",
+        "tech_park": "Infopark Phase II",
+        "source": "https://www.questglobal.com/contact-us/#Locations"
+      },
+      {
+        "city": "Trivandrum",
+        "district": "Thiruvananthapuram",
+        "state": "Kerala",
+        "country": "India",
+        "type": "office",
+        "tech_park": "Technopark Phase I",
+        "source": "https://www.questglobal.com/contact-us/#Locations"
+      }
+    ],
+    "category": [
+      "IT Services"
+    ],
+    "careers": "https://careers.quest-global.com/global/en",
+    "socials": {
+      "linkedin": "https://www.linkedin.com/company/quest-global/",
+      "x": "https://x.com/QuEST_Global",
+      "instagram": "https://www.instagram.com/questglobal/?hl=en",
+      "facebook": "https://www.facebook.com/QuestGlobal/",
+      "youtube": "https://www.youtube.com/channel/UClJ3JM6fb_4F-ghhCNF0UKw"
+    }
+  },
+  {
+    "name": "retailcloud",
+    "website": "http://www.retailcloud.com/",
+    "headquarters": {
+      "city": "Concord",
+      "state": "California",
+      "country": "USA"
+    },
+    "locations": [
+      {
+        "city": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "country": "India",
+        "type": "office",
+        "tech_park": "UL CyberPark",
+        "source": "https://retailcloud.com/contact-us/"
+      }
+    ],
+    "category": [
+      "IT Services",
+      "Retail"
+    ],
+    "careers": "https://retailcloud.com/career/",
+    "socials": {
+      "linkedin": "https://www.linkedin.com/company/retailcloud/",
+      "instagram": "https://www.instagram.com/retailcloud_official/",
+      "facebook": "https://www.facebook.com/retailmadesimple/"
+    }
+  },
+  {
+    "name": "Sapling Creations",
+    "website": "https://saplingcreations.com/",
+    "headquarters": {
+      "city": "Kozhikode",
+      "state": "Kerala",
+      "country": "India"
+    },
+    "locations": [
+      {
+        "city": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "country": "India",
+        "type": "headquarters",
+        "tech_park": "Cyberpark Kozhikode",
+        "source": "https://saplingcreations.com/"
+      }
+    ],
+    "category": [
+      "IT Services"
+    ],
+    "careers": "https://saplingcreations.com/careers/",
+    "socials": {
+      "linkedin": "https://www.linkedin.com/company/sapling-creations",
+      "x": "https://x.com/sapling_creatio",
+      "instagram": "https://www.instagram.com/saplingcreations_",
+      "facebook": "https://www.facebook.com/SaplingCreation/"
+    }
+  },
+  {
+    "name": "Sizcom Digital",
+    "website": "https://www.sizcomdigital.com/",
+    "headquarters": {
+      "city": "Kozhikode",
+      "state": "Kerala",
+      "country": "India"
+    },
+    "locations": [
+      {
+        "city": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "country": "India",
+        "type": "office",
+        "tech_park": "UL CyberPark",
+        "source": "https://www.sizcomdigital.com/contact.html"
+      }
+    ],
+    "category": [
+      "IT Services"
+    ],
+    "socials": {
+      "linkedin": "https://www.linkedin.com/company/sizcomdigital/",
+      "x": "https://x.com/SizcomD",
+      "instagram": "https://www.instagram.com/sizcom_digital/"
+    }
+  },
+  {
+    "name": "SkyBook Global",
+    "website": "https://skybookglobal.com/",
+    "headquarters": {
+      "city": "Kozhikode",
+      "state": "Kerala",
+      "country": "India"
+    },
+    "locations": [
+      {
+        "city": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "country": "India",
+        "type": "headquarters",
+        "tech_park": "UL CyberPark",
+        "source": "https://skybookglobal.com"
+      }
+    ],
+    "category": [
+      "Finance Services",
+      "IT Services",
+      "Travel"
+    ],
+    "careers": "https://skybookglobal.com/careers/",
+    "socials": {
+      "linkedin": "https://www.linkedin.com/company/skybookglobal/",
+      "x": "https://x.com/Skybookgbl",
+      "instagram": "https://www.instagram.com/skybookglobal",
+      "facebook": "https://www.facebook.com/skybookglobal"
+    }
+  },
+  {
+    "name": "Soxo",
+    "website": "https://soxo.in/",
+    "headquarters": {
+      "city": "Kozhikode",
+      "state": "Kerala",
+      "country": "India"
+    },
+    "locations": [
+      {
+        "city": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "country": "India",
+        "type": "headquarters",
+        "tech_park": "Cyberpark Kozhikode",
+        "source": "https://soxo.in/"
+      }
+    ],
+    "category": [
+      "Sofware Development",
+      "IT Services"
+    ],
+    "careers": "https://soxo.in/career.html",
+    "socials": {
+      "linkedin": "https://www.linkedin.com/company/soxo"
+    }
+  },
+  {
+    "name": "Stackroots Technology Solutions Pvt Ltd",
+    "website": "https://www.stackroots.in/",
+    "headquarters": {
+      "city": "Kozhikode",
+      "state": "Kerala",
+      "country": "India"
+    },
+    "locations": [
+      {
+        "city": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "country": "India",
+        "type": "headquarters",
+        "tech_park": "UL CyberPark",
+        "source": "https://www.stackroots.in/"
+      }
+    ],
+    "category": [
+      "IT Services",
+      "Software Development"
+    ],
+    "careers": "https://www.stackroots.in/careers",
+    "socials": {
+      "linkedin": "https://www.linkedin.com/company/stackroots-technology-solutions/",
+      "instagram": "https://www.instagram.com/stackroots.technologies",
+      "facebook": "https://www.facebook.com/stackrootstechnology"
+    }
+  },
+  {
+    "name": "Synosys",
+    "website": "https://synosys.ai/",
+    "locations": [
+      {
+        "city": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "country": "India",
+        "type": "office",
+        "tech_park": "UL CyberPark",
+        "source": "https://synosys.ai/contact-us/"
+      }
+    ],
+    "category": [
+      "IT Services"
+    ],
+    "socials": {
+      "linkedin": "https://www.linkedin.com/company/synosys/",
+      "instagram": "https://www.instagram.com/synosys_official"
+    }
+  },
+  {
+    "name": "Tata Consultancy Services Ltd",
+    "website": "https://www.tcs.com/",
+    "headquarters": {
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "country": "India"
+    },
+    "locations": [
+      {
+        "city": "Trivandrum",
+        "district": "Thiruvananthapuram",
+        "state": "Kerala",
+        "country": "India",
+        "type": "office",
+        "tech_park": "Technopark Phase I",
+        "source": "https://technopark.in/company-details/6067?company=Tata%20Consultancy%20Services%20Ltd"
+      }
+    ],
+    "category": [
+      "IT Services"
+    ],
+    "careers": "https://www.tcs.com/careers",
+    "socials": {
+      "linkedin": "https://www.linkedin.com/company/tata-consultancy-services/"
+    }
+  },
+  {
+    "name": "Tata Elxsi",
+    "website": "https://www.tataelxsi.com",
+    "headquarters": {
+      "city": "Bangalore",
+      "state": "Karnataka",
+      "country": "India"
+    },
+    "locations": [
+      {
+        "city": "Trivandrum",
+        "district": "Thiruvananthapuram",
+        "state": "Kerala",
+        "country": "India",
+        "type": "office",
+        "tech_park": "Technopark Phase I",
+        "source": "https://www.tataelxsi.com/contact-us"
+      },
+      {
+        "city": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "country": "India",
+        "type": "office",
+        "tech_park": "UL CyberPark",
+        "source": "https://www.tataelxsi.com/contact-us"
+      }
+    ],
+    "category": [
+      "IT Services"
+    ],
+    "careers": "https://www.tataelxsi.com/careers/job-openings",
+    "socials": {
+      "linkedin": "https://www.linkedin.com/company/tataelxsi",
+      "x": "https://x.com/tataelxsi",
+      "instagram": "https://www.instagram.com/tataelxsi_worldwide/",
+      "facebook": "https://www.facebook.com/ElxsiTata",
+      "youtube": "https://www.youtube.com/channel/UCHr9K9n0INe57n39WJOUeiQ"
+    }
+  },
+  {
+    "name": "Techlogica IT DT Solutions",
+    "website": "http://www.techlogica.com/",
+    "headquarters": {
+      "city": "Kozhikode",
+      "state": "Kerala",
+      "country": "India"
+    },
+    "locations": [
+      {
+        "city": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "country": "India",
+        "type": "headquarters",
+        "tech_park": "Cyberpark Kozhikode",
+        "source": "https://techlogica.com"
+      }
+    ],
+    "category": [
+      "IT Services"
+    ],
+    "careers": "https://techlogica.com/join-our-team/",
+    "socials": {
+      "linkedin": "https://www.linkedin.com/company/techlogica-it-dt-solutions/",
+      "instagram": "https://www.instagram.com/techlogicaitdt/",
+      "facebook": "https://www.facebook.com/techlogicaindia"
+    }
+  },
+  {
+    "name": "Technaureus Info Solutions Pvt Ltd",
+    "website": "https://www.technaureus.com/",
+    "headquarters": {
+      "city": "Kozhikode",
+      "state": "Kerala",
+      "country": "India"
+    },
+    "locations": [
+      {
+        "city": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "country": "India",
+        "type": "headquarters",
+        "tech_park": "Cyberpark Kozhikode",
+        "source": "https://www.technaureus.com/contact/"
+      }
+    ],
+    "category": [
+      "IT Services"
+    ],
+    "careers": "https://www.technaureus.com/careers/",
+    "socials": {
+      "linkedin": "https://www.linkedin.com/company/technaureus-info-solutions/",
+      "x": "https://x.com/technaureus",
+      "instagram": "https://www.instagram.com/technaureus/",
+      "facebook": "https://www.facebook.com/technaureus/",
+      "youtube": "https://www.youtube.com/channel/UChusfuYvl4Xbf7-RLP5hHFg/"
+    }
+  },
+  {
+    "name": "Technical Xperts Group",
+    "website": "https://txglive.com/",
+    "headquarters": {
+      "city": "Kozhikode",
+      "state": "Kerala",
+      "country": "India"
+    },
+    "locations": [
+      {
+        "city": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "country": "India",
+        "type": "headquarters",
+        "tech_park": "HILITE Business Park Phahse II",
+        "source": "https://txglive.com/contact-us/"
+      },
+      {
+        "city": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "country": "India",
+        "type": "office",
+        "tech_park": "Cyberpark Kozhikode",
+        "source": "https://txglive.com/contact-us/"
+      }
+    ],
+    "category": [
+      "Construction"
+    ],
+    "careers": "https://txglive.com/careers/",
+    "socials": {
+      "linkedin": "https://www.linkedin.com/company/technicalxpertsgroup-txg/",
+      "x": "https://x.com/techxpertsgroup",
+      "instagram": "https://www.instagram.com/technicalxpertsgrouptxg",
+      "facebook": "https://www.facebook.com/technicalxpertsgrouptxg/",
+      "youtube": "https://www.youtube.com/@technical-xperts-group_txg"
+    }
+  },
+  {
+    "name": "Techtadd",
+    "website": "https://techtadd.in/",
+    "locations": [
+      {
+        "city": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "country": "India",
+        "type": "office",
+        "tech_park": "UL CyberPark",
+        "source": "https://techtadd.in/contact-us/"
+      }
+    ],
+    "category": [
+      "Advertising",
+      "Digital Marketing"
+    ],
+    "careers": "https://techtadd.in/careers/",
+    "socials": {
+      "linkedin": "https://www.linkedin.com/company/techtadd-india/",
+      "x": "https://x.com/Techtaddindia",
+      "instagram": "https://www.instagram.com/techtaddindia",
+      "facebook": "https://www.facebook.com/Techtaddindia",
+      "youtube": "https://www.youtube.com/@Techtaddindia"
+    }
+  },
+  {
+    "name": "Tigabits Technologies",
+    "website": "http://www.tigabits.com/",
+    "headquarters": {
+      "city": "Kozhikode",
+      "state": "Kerala",
+      "country": "India"
+    },
+    "locations": [
+      {
+        "city": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "country": "India",
+        "type": "headquarters",
+        "tech_park": "Cyberpark Kozhikode",
+        "source": "https://www.linkedin.com/company/tigabits-technologies-llp/about"
+      }
+    ],
+    "category": [
+      "Software Development",
+      "IT Services"
+    ],
+    "careers": "https://tigabits.com/careers",
+    "socials": {
+      "linkedin": "https://www.linkedin.com/company/tigabits-technologies-llp/",
+      "x": "https://x.com/tigabits",
+      "instagram": "https://www.instagram.com/tigabits/",
+      "facebook": "https://www.facebook.com/tigabitstechnologies",
+      "youtube": "https://www.youtube.com/channel/UCpoBvMoVaJEvLKBjuANudOw"
+    }
+  },
+  {
+    "name": "Times World Media and Technology Solutions Pvt Ltd",
+    "website": "https://www.timesworld.com/",
+    "headquarters": {
+      "city": "Dubai",
+      "state": "Dubai",
+      "country": "UAE"
+    },
+    "locations": [
+      {
+        "city": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "country": "India",
+        "type": "office",
+        "tech_park": "Cyberpark Kozhikode",
+        "source": "https://www.timesworld.com/contact"
+      },
+      {
+        "city": "Trivandrum",
+        "district": "Thiruvananthapuram",
+        "state": "Kerala",
+        "country": "India",
+        "type": "office",
+        "tech_park": "Technopark Phase III",
+        "source": "https://www.timesworld.com/contact"
+      }
+    ],
+    "category": [
+      "IT Services"
+    ],
+    "careers": "https://www.timesworld.com/careers",
+    "socials": {
+      "linkedin": "https://www.linkedin.com/company/timesworld-technologies/",
+      "instagram": "https://www.instagram.com/timesworld.ig/",
+      "facebook": "https://www.facebook.com/timesworldtech/"
+    }
+  },
+  {
+    "name": "Tragon Media Pvt Ltd",
+    "website": "https://trogonmedia.com/",
+    "headquarters": {
+      "city": "Kozhikode",
+      "state": "Kerala",
+      "country": "India"
+    },
+    "locations": [
+      {
+        "city": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "country": "India",
+        "type": "headquarters",
+        "tech_park": "UL CyberPark",
+        "source": "https://trogonmedia.com/contact"
+      }
+    ],
+    "category": [
+      "IT Services"
+    ],
+    "careers": "https://trogonmedia.com/career",
+    "socials": {
+      "linkedin": "https://www.linkedin.com/company/trogonmedia/",
+      "x": "https://x.com/trogonmedia",
+      "instagram": "https://www.instagram.com/trogonmedia/",
+      "facebook": "https://www.facebook.com/TrogonMedia/"
+    }
+  },
+  {
+    "name": "ULTS Technology Solutions Pvt Ltd",
+    "website": "https://www.ultsglobal.com",
+    "headquarters": {
+      "city": "Kozhikode",
+      "state": "Kerala",
+      "country": "India"
+    },
+    "locations": [
+      {
+        "city": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "country": "India",
+        "type": "headquarters",
+        "tech_park": "UL CyberPark",
+        "source": "https://www.ultsglobal.com"
+      }
+    ],
+    "category": [
+      "IT Services"
+    ],
+    "careers": "https://www.ultsglobal.com/career",
+    "socials": {
+      "linkedin": "https://www.linkedin.com/company/ul-technology-solution",
+      "x": "https://x.com/ultechnology",
+      "facebook": "https://www.facebook.com/ULTechnologySolutions/"
+    }
+  },
+  {
+    "name": "UST Global",
+    "website": "https://www.ust.com/",
+    "headquarters": {
+      "city": "Aliso Viejo",
+      "state": "California",
+      "country": "USA"
+    },
+    "locations": [
+      {
+        "city": "Trivandrum",
+        "district": "Thiruvananthapuram",
+        "state": "Kerala",
+        "country": "India",
+        "type": "office",
+        "tech_park": "Technopark Phase I",
+        "source": "https://www.ust.com/en/who-we-are/locations"
+      },
+      {
+        "city": "Kochi",
+        "district": "Ernakulam",
+        "state": "Kerala",
+        "country": "India",
+        "type": "office",
+        "tech_park": "Infopark Phase I",
+        "source": "https://www.ust.com/en/who-we-are/locations"
+      }
+    ],
+    "category": [
+      "IT Services"
+    ],
+    "careers": "https://www.ust.com/en/jobsearch",
+    "socials": {
+      "linkedin": "https://www.linkedin.com/company/ustglobal/",
+      "instagram": "https://www.instagram.com/ust.global/",
+      "facebook": "https://www.facebook.com/USTglobal",
+      "youtube": "https://www.youtube.com/user/ustglobalweb"
+    }
+  },
+  {
+    "name": "Veuz Concepts",
+    "website": "http://www.veuzconcepts.com/",
+    "headquarters": {
+      "city": "Jeddah",
+      "state": "Saudi Arabia",
+      "country": "UAE"
+    },
+    "locations": [
+      {
+        "city": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "country": "India",
+        "type": "office",
+        "tech_park": "Cyberpark Kozhikode",
+        "source": "https://www.linkedin.com/company/veuzconcepts/about/"
+      },
+      {
+        "city": "Kozhi",
+        "district": "Ernakulam",
+        "state": "Kerala",
+        "country": "India",
+        "type": "office",
+        "tech_park": "Technozone Business Park",
+        "source": "https://www.linkedin.com/company/veuzconcepts/about/"
+      }
+    ],
+    "category": [
+      "IT Services"
+    ],
+    "careers": "https://careers.veuzconcepts.com/",
+    "socials": {
+      "linkedin": "https://www.linkedin.com/company/veuzconcepts/",
+      "x": "https://x.com/VeuzConcepts",
+      "instagram": "https://www.instagram.com/veuzconcepts/",
+      "facebook": "https://www.facebook.com/veuzconcepts/",
+      "youtube": "https://www.youtube.com/@VEUZCONCEPTS/"
+    }
+  },
+  {
+    "name": "Vikn Codes",
+    "website": "https://www.vikncodes.com/",
+    "headquarters": {
+      "city": "Kozhikode",
+      "state": "Kerala",
+      "country": "India"
+    },
+    "locations": [
+      {
+        "city": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "country": "India",
+        "type": "headquarters",
+        "tech_park": "Cyberpark Kozhikode",
+        "source": "https://www.vikncodes.com/contact"
+      }
+    ],
+    "category": [
+      "IT Services"
+    ],
+    "careers": "https://www.vikncodes.com/careers",
+    "socials": {
+      "linkedin": "https://www.linkedin.com/company/vikncodes",
+      "x": "https://x.com/ViknCodes",
+      "instagram": "https://www.instagram.com/vikncodes/",
+      "facebook": "https://www.facebook.com/vikncodesllp"
+    }
+  },
+  {
+    "name": "Vinam Solutions Pvt Ltd",
+    "website": "http://www.vinam.in/",
+    "headquarters": {
+      "city": "Kozhikode",
+      "state": "Kerala",
+      "country": "India"
+    },
+    "locations": [
+      {
+        "city": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "country": "India",
+        "type": "headquarters",
+        "tech_park": "HILITE Business Park Kozhikode",
+        "source": "https://www.linkedin.com/company/vinam-solutions-pvt-ltd/about/"
+      },
+      {
+        "city": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "country": "India",
+        "type": "office",
+        "tech_park": "Cyberpark Kozhikode",
+        "source": "https://www.linkedin.com/company/vinam-solutions-pvt-ltd/about/"
+      }
+    ],
+    "category": [
+      "IT Services"
+    ],
+    "careers": "https://www.vinamsolutions.com/career/",
+    "socials": {
+      "linkedin": "https://www.linkedin.com/company/vinam-solutions-pvt-ltd/",
+      "x": "https://x.com/vinamsolutions",
+      "facebook": "https://www.facebook.com/vinamsolutions"
+    }
+  },
+  {
+    "name": "Wattlercorp Cybersecurity Labs LLP",
+    "website": "https://www.wattlecorp.com/",
+    "headquarters": {
+      "city": "Dubai",
+      "state": "Dubai",
+      "country": "UAE"
+    },
+    "locations": [
+      {
+        "city": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "country": "India",
+        "type": "office",
+        "tech_park": "Cyberpark Kozhikode",
+        "source": "https://www.wattlecorp.com/in/contact/"
+      },
+      {
+        "city": "Kochi",
+        "district": "Ernakulam",
+        "state": "Kerala",
+        "country": "India",
+        "type": "office",
+        "source": "https://www.wattlecorp.com/in/contact/"
+      },
+      {
+        "city": "Trivandrum",
+        "district": "Thiruvananthapuram",
+        "state": "Kerala",
+        "country": "India",
+        "type": "office",
+        "source": "https://www.wattlecorp.com/in/contact/"
+      }
+    ],
+    "category": [
+      "IT Services",
+      "Cyber Security"
+    ],
+    "careers": "https://www.wattlecorp.com/career/",
+    "socials": {
+      "linkedin": "https://www.linkedin.com/company/wattlecorp/",
+      "x": "https://x.com/wattlecorp",
+      "instagram": "https://www.instagram.com/wattlecorp_/",
+      "facebook": "https://www.facebook.com/wattlecorp",
+      "youtube": "https://www.youtube.com/channel/UCEh7QPWgqktIHMWKmUGgojg"
+    }
+  },
+  {
+    "name": "WelkinWits Technologies LLP",
+    "website": "https://www.welkinwitstech.com/",
+    "headquarters": {
+      "city": "Kozhikode",
+      "state": "Kerala",
+      "country": "India"
+    },
+    "locations": [
+      {
+        "city": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "country": "India",
+        "type": "headquarters",
+        "tech_park": "Cyberpark Kozhikode",
+        "source": "https://www.welkinwitstech.com/contact/"
+      }
+    ],
+    "category": [
+      "IT Services"
+    ],
+    "careers": "https://www.welkinwitstech.com/career/",
+    "socials": {
+      "linkedin": "https://www.linkedin.com/company/welkinwits-technologies-llp/",
+      "facebook": "https://www.facebook.com/welkinwits",
+      "youtube": "https://www.youtube.com/@welkinwitstechnologiesllp"
+    }
+  },
+  {
+    "name": "Yarddiant Web Lounge",
+    "website": "https://www.yarddiant.com/",
+    "headquarters": {
+      "city": "Kozhikode",
+      "state": "Kerala",
+      "country": "India"
+    },
+    "locations": [
+      {
+        "city": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "country": "India",
+        "type": "headquarters",
+        "tech_park": "Cyberpark Kozhikode",
+        "source": "https://www.yarddiant.com/contact.html"
+      }
+    ],
+    "category": [
+      "IT Services"
+    ],
+    "socials": {
+      "linkedin": "https://www.linkedin.com/company/yarddiant/"
+    }
+  },
+  {
+    "name": "YOUGotaGift",
+    "website": "https://yougotagift.com/",
+    "locations": [
+      {
+        "city": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "country": "India",
+        "type": "office",
+        "tech_park": "Cyberpark Kozhikode",
+        "source": "https://www.linkedin.com/company/yougotagift-com/"
+      }
+    ],
+    "category": [
+      "IT Services"
+    ],
+    "socials": {
+      "linkedin": "https://www.linkedin.com/company/yougotagift-com/",
+      "instagram": "https://www.instagram.com/yougotagift/",
+      "facebook": "https://www.facebook.com/yougotagift"
+    }
+  },
+  {
+    "name": "Zennode Technologies",
+    "website": "https://zennode.com/",
+    "headquarters": {
+      "city": "Kozhikode",
+      "state": "Kerala",
+      "country": "India"
+    },
+    "locations": [
+      {
+        "city": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "country": "India",
+        "type": "headquarters",
+        "tech_park": "Kozhikode",
+        "source": "https://zennode.com/"
+      }
+    ],
+    "category": [
+      "IT Services"
+    ],
+    "careers": "https://zennode.com/careers/",
+    "socials": {
+      "linkedin": "https://www.linkedin.com/company/zennode/",
+      "instagram": "https://www.instagram.com/zennode.tech/",
+      "facebook": "https://www.facebook.com/zennode.tech"
+    }
+  },
+  {
+    "name": "Zinfog Codelabs Pvt Ltd",
+    "website": "http://www.zinfog.com/",
+    "headquarters": {
+      "city": "Kozhikode",
+      "state": "Kerala",
+      "country": "India"
+    },
+    "locations": [
+      {
+        "city": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "country": "India",
+        "type": "headquarters",
+        "tech_park": "Cyberpark Kozhikode",
+        "source": "https://www.linkedin.com/company/zinfog-codelabs/about/"
+      }
+    ],
+    "category": [
+      "IT Services"
+    ],
+    "socials": {
+      "linkedin": "https://www.linkedin.com/company/zinfog-codelabs/"
+    }
+  },
+  {
+    "name": "Zoondia",
+    "website": "https://www.zoondia.com/",
+    "headquarters": {
+      "city": "Trivandrum",
+      "state": "Kerala",
+      "country": "India"
+    },
+    "locations": [
+      {
+        "city": "Trivandrum",
+        "district": "Thiruvananthapuram",
+        "state": "Kerala",
+        "country": "India",
+        "type": "headquarters",
+        "tech_park": "Technopark Phas II",
+        "source": "https://www.linkedin.com/company/zoondia-software-pvt-ltd/about/"
+      },
+      {
+        "city": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "country": "India",
+        "type": "office",
+        "tech_park": "Cyberpark Kozhikode",
+        "source": "https://www.linkedin.com/company/zoondia-software-pvt-ltd/about/"
+      }
+    ],
+    "category": [
+      "IT Services"
+    ],
+    "careers": "https://www.zoondia.com/careers/",
+    "socials": {
+      "linkedin": "https://www.linkedin.com/company/zoondia-software-pvt-ltd/",
+      "x": "https://x.com/zoondia",
+      "instagram": "https://www.instagram.com/zoondia/",
+      "facebook": "https://www.facebook.com/zoondia"
+    }
+  }
 ]
